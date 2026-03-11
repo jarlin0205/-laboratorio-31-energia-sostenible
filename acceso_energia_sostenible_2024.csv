@@ -1,0 +1,1201 @@
+id_comunidad,region,departamento,fuente_principal_energia,acceso_energia_sostenible,horas_energia_diaria,nivel_educativo_promedio,nivel_ingreso_promedio,nivel_contaminacion_residencial,estado_salud_reportado,fecha_registro
+COM0001,urbana,Nariño,solar,No,12,universitario,532911,bajo,bueno,20240101
+COM0002,rural,Chocó,leña,Sí,22,básico,1444634,medio,regular,20240102
+COM0003,rural,Nariño,ninguna,Sí,13,universitario,387876,medio,malo,20240103
+COM0004,urbana,La Guajira,eléctrica,No,6,técnico,909654,bajo,bueno,20240104
+COM0005,urbana,Antioquia,eólica,Sí,13,técnico,837691,alto,malo,20240105
+COM0006,urbana,La Guajira,gas,No,14,técnico,1690772,alto,malo,20240106
+COM0007,urbana,La Guajira,solar,No,11,básico,1072838,medio,regular,20240107
+COM0008,rural,Cundinamarca,leña,Sí,16,técnico,561420,alto,malo,20240108
+COM0009,rural,Cundinamarca,eléctrica,Sí,8,medio,777843,alto,regular,20240109
+COM0010,rural,Cundinamarca,gas,Sí,21,técnico,635639,bajo,bueno,20240110
+COM0011,urbana,Cundinamarca,leña,Sí,14,universitario,463004,medio,malo,20240111
+COM0012,rural,Nariño,leña,No,11,universitario,658234,medio,bueno,20240112
+COM0013,rural,Chocó,gas,No,1,universitario,1647421,bajo,bueno,20240113
+COM0014,urbana,Antioquia,eléctrica,No,4,básico,696601,alto,bueno,20240114
+COM0015,urbana,La Guajira,ninguna,No,12,medio,881529,medio,malo,20240115
+COM0016,urbana,Nariño,eléctrica,Sí,19,técnico,965727,alto,regular,20240116
+COM0017,urbana,Antioquia,eólica,No,22,medio,365030,medio,malo,20240117
+COM0018,urbana,Nariño,solar,No,7,medio,1512980,medio,bueno,20240118
+COM0019,urbana,Nariño,gas,No,13,universitario,1302682,medio,regular,20240119
+COM0020,urbana,La Guajira,ninguna,No,14,universitario,1555973,medio,bueno,20240120
+COM0021,rural,Chocó,gas,Sí,10,universitario,779702,alto,regular,20240121
+COM0022,urbana,Cundinamarca,gas,No,0,básico,1767355,alto,malo,20240122
+COM0023,urbana,Chocó,eléctrica,Sí,20,medio,405185,alto,regular,20240123
+COM0024,urbana,La Guajira,solar,Sí,2,medio,1384980,alto,malo,20240124
+COM0025,urbana,La Guajira,eólica,Sí,16,básico,355182,bajo,bueno,20240125
+COM0026,rural,La Guajira,leña,No,18,básico,1643711,medio,regular,20240126
+COM0027,urbana,Antioquia,leña,No,13,básico,1977465,medio,bueno,20240127
+COM0028,urbana,Chocó,gas,No,21,medio,1003023,medio,regular,20240128
+COM0029,urbana,Chocó,solar,No,22,medio,1152318,bajo,malo,20240129
+COM0030,urbana,Nariño,ninguna,No,7,universitario,1994866,alto,regular,20240130
+COM0031,rural,Nariño,eléctrica,No,12,universitario,645992,medio,regular,20240131
+COM0032,urbana,Nariño,solar,Sí,19,medio,1241631,alto,malo,20240201
+COM0033,urbana,La Guajira,solar,Sí,2,universitario,1144124,alto,malo,20240202
+COM0034,rural,Chocó,eléctrica,Sí,4,básico,1574037,bajo,malo,20240203
+COM0035,rural,La Guajira,gas,No,8,técnico,1120217,bajo,regular,20240204
+COM0036,rural,Antioquia,solar,No,5,universitario,908434,alto,bueno,20240205
+COM0037,urbana,Nariño,leña,Sí,21,medio,1306630,medio,regular,20240206
+COM0038,urbana,La Guajira,eléctrica,Sí,1,universitario,788195,medio,regular,20240207
+COM0039,rural,La Guajira,ninguna,No,12,universitario,872285,bajo,bueno,20240208
+COM0040,urbana,Antioquia,eólica,Sí,4,universitario,1880034,bajo,malo,20240209
+COM0041,urbana,Cundinamarca,gas,No,7,técnico,444375,bajo,regular,20240210
+COM0042,urbana,Chocó,eléctrica,No,22,básico,1682463,bajo,bueno,20240211
+COM0043,urbana,Cundinamarca,eólica,Sí,0,medio,1819644,bajo,malo,20240212
+COM0044,rural,Nariño,eólica,Sí,19,técnico,335187,bajo,malo,20240213
+COM0045,urbana,La Guajira,ninguna,No,11,medio,1289280,bajo,regular,20240214
+COM0046,rural,Antioquia,solar,No,22,medio,957253,medio,malo,20240215
+COM0047,urbana,Antioquia,ninguna,Sí,10,medio,1386666,bajo,malo,20240216
+COM0048,urbana,Chocó,solar,No,6,técnico,1282426,bajo,bueno,20240217
+COM0049,urbana,Cundinamarca,solar,Sí,14,básico,1818560,medio,bueno,20240218
+COM0050,urbana,Chocó,eléctrica,Sí,21,medio,1077766,medio,malo,20240219
+COM0051,rural,La Guajira,eléctrica,No,23,básico,1666750,alto,bueno,20240220
+COM0052,rural,Chocó,gas,No,10,básico,841797,bajo,malo,20240221
+COM0053,rural,Antioquia,solar,Sí,21,universitario,368653,bajo,regular,20240222
+COM0054,rural,Antioquia,eólica,No,15,técnico,992289,bajo,bueno,20240223
+COM0055,urbana,Nariño,leña,No,2,técnico,1740346,bajo,malo,20240224
+COM0056,rural,Nariño,gas,Sí,19,universitario,566186,alto,malo,20240225
+COM0057,urbana,La Guajira,eléctrica,Sí,13,universitario,1542222,medio,bueno,20240226
+COM0058,urbana,Cundinamarca,ninguna,No,2,básico,1647921,medio,bueno,20240227
+COM0059,urbana,Chocó,gas,Sí,0,medio,1886880,bajo,regular,20240228
+COM0060,urbana,La Guajira,gas,Sí,20,técnico,587166,bajo,malo,20240229
+COM0061,urbana,Nariño,gas,Sí,14,medio,852226,bajo,regular,20240301
+COM0062,urbana,Chocó,gas,No,0,medio,1523326,alto,regular,20240302
+COM0063,rural,Nariño,leña,No,16,universitario,1204603,alto,regular,20240303
+COM0064,urbana,Chocó,ninguna,No,1,medio,560710,medio,bueno,20240304
+COM0065,urbana,Cundinamarca,ninguna,Sí,19,básico,1580896,bajo,regular,20240305
+COM0066,urbana,La Guajira,ninguna,No,5,universitario,1148152,bajo,bueno,20240306
+COM0067,urbana,Chocó,solar,No,7,medio,1716234,bajo,bueno,20240307
+COM0068,rural,Antioquia,eólica,No,15,universitario,1012165,bajo,regular,20240308
+COM0069,urbana,Antioquia,ninguna,No,18,básico,1425054,alto,regular,20240309
+COM0070,rural,Chocó,gas,Sí,0,básico,1753953,medio,malo,20240310
+COM0071,rural,Chocó,gas,No,2,medio,1238193,medio,regular,20240311
+COM0072,urbana,Chocó,ninguna,Sí,2,universitario,1475677,alto,malo,20240312
+COM0073,urbana,Antioquia,ninguna,Sí,4,medio,1705419,bajo,regular,20240313
+COM0074,rural,Antioquia,gas,Sí,11,medio,1843103,medio,regular,20240314
+COM0075,rural,Chocó,solar,Sí,11,universitario,1709993,medio,regular,20240315
+COM0076,rural,Nariño,eléctrica,Sí,19,medio,888033,alto,regular,20240316
+COM0077,rural,Nariño,eléctrica,No,12,básico,1344385,bajo,malo,20240317
+COM0078,urbana,Cundinamarca,ninguna,Sí,19,universitario,1480859,medio,malo,20240318
+COM0079,urbana,La Guajira,leña,No,8,universitario,693445,bajo,regular,20240319
+COM0080,urbana,Nariño,ninguna,Sí,6,universitario,1729692,medio,regular,20240320
+COM0081,rural,Antioquia,ninguna,Sí,3,universitario,741758,alto,malo,20240321
+COM0082,rural,Nariño,eléctrica,No,18,medio,1450065,bajo,bueno,20240322
+COM0083,urbana,Cundinamarca,gas,Sí,21,medio,856107,alto,bueno,20240323
+COM0084,urbana,Cundinamarca,ninguna,Sí,18,básico,347779,medio,bueno,20240324
+COM0085,urbana,La Guajira,gas,No,5,técnico,1702964,alto,malo,20240325
+COM0086,urbana,Nariño,gas,Sí,12,técnico,889872,alto,malo,20240326
+COM0087,rural,Antioquia,leña,Sí,10,básico,1761742,alto,bueno,20240327
+COM0088,rural,Antioquia,gas,Sí,12,técnico,1597391,medio,bueno,20240328
+COM0089,rural,Chocó,eléctrica,No,12,básico,1144464,bajo,regular,20240329
+COM0090,urbana,Antioquia,solar,No,21,medio,677218,alto,malo,20240330
+COM0091,urbana,La Guajira,solar,No,19,universitario,1709993,bajo,malo,20240331
+COM0092,rural,La Guajira,eólica,No,14,universitario,1114468,medio,bueno,20240401
+COM0093,rural,Antioquia,ninguna,Sí,20,medio,1603533,bajo,bueno,20240402
+COM0094,urbana,Antioquia,eléctrica,Sí,12,universitario,1944220,alto,malo,20240403
+COM0095,rural,Chocó,gas,No,21,universitario,445364,alto,regular,20240404
+COM0096,urbana,Antioquia,solar,Sí,10,técnico,827340,alto,bueno,20240405
+COM0097,urbana,Chocó,eléctrica,Sí,18,medio,1655097,alto,malo,20240406
+COM0098,urbana,Chocó,solar,Sí,7,técnico,1547486,alto,malo,20240407
+COM0099,urbana,Antioquia,gas,Sí,19,técnico,629963,alto,regular,20240408
+COM0100,urbana,Cundinamarca,solar,No,7,universitario,1325607,medio,regular,20240409
+COM0101,urbana,Cundinamarca,ninguna,Sí,9,universitario,1495268,medio,bueno,20240410
+COM0102,rural,Chocó,ninguna,Sí,15,medio,1379037,medio,bueno,20240411
+COM0103,urbana,Antioquia,eólica,Sí,18,universitario,1315930,bajo,bueno,20240412
+COM0104,urbana,Cundinamarca,eólica,No,22,universitario,1358048,bajo,malo,20240413
+COM0105,rural,Antioquia,solar,Sí,10,medio,1155695,medio,bueno,20240414
+COM0106,urbana,Antioquia,eléctrica,Sí,12,universitario,412036,bajo,malo,20240415
+COM0107,urbana,Antioquia,ninguna,No,8,técnico,488674,bajo,bueno,20240416
+COM0108,rural,Nariño,eléctrica,No,19,medio,587667,alto,regular,20240417
+COM0109,urbana,Antioquia,eléctrica,Sí,23,universitario,1189694,alto,regular,20240418
+COM0110,urbana,Nariño,solar,Sí,18,básico,890348,bajo,malo,20240419
+COM0111,urbana,Chocó,eléctrica,Sí,15,medio,1619799,bajo,regular,20240420
+COM0112,urbana,Cundinamarca,ninguna,Sí,6,medio,963759,medio,malo,20240421
+COM0113,rural,Cundinamarca,gas,Sí,18,básico,1671446,bajo,malo,20240422
+COM0114,rural,Cundinamarca,eólica,Sí,11,universitario,1703626,alto,regular,20240423
+COM0115,rural,Cundinamarca,gas,Sí,14,universitario,1627252,bajo,malo,20240424
+COM0116,rural,Cundinamarca,eléctrica,Sí,22,medio,1209121,medio,regular,20240425
+COM0117,rural,Cundinamarca,gas,No,13,medio,1824149,alto,bueno,20240426
+COM0118,urbana,Cundinamarca,ninguna,No,10,universitario,343162,alto,bueno,20240427
+COM0119,rural,Chocó,ninguna,No,9,universitario,573497,alto,regular,20240428
+COM0120,urbana,Antioquia,eléctrica,Sí,10,técnico,412313,alto,regular,20240429
+COM0121,rural,La Guajira,solar,Sí,5,medio,328477,bajo,regular,20240430
+COM0122,rural,Nariño,gas,No,1,medio,386373,medio,regular,20240501
+COM0123,urbana,La Guajira,solar,Sí,10,básico,993464,bajo,bueno,20240502
+COM0124,urbana,La Guajira,solar,Sí,18,técnico,1018730,bajo,malo,20240503
+COM0125,urbana,Antioquia,leña,No,5,universitario,1877415,alto,malo,20240504
+COM0126,urbana,Antioquia,eléctrica,No,13,técnico,368359,medio,bueno,20240505
+COM0127,rural,Antioquia,eólica,No,19,universitario,1796672,alto,malo,20240506
+COM0128,rural,Cundinamarca,ninguna,Sí,5,universitario,1492564,bajo,bueno,20240507
+COM0129,urbana,Chocó,ninguna,Sí,16,técnico,1474726,bajo,malo,20240508
+COM0130,urbana,Cundinamarca,eléctrica,No,9,medio,773919,alto,regular,20240509
+COM0131,urbana,Chocó,eólica,Sí,0,universitario,1658356,bajo,regular,20240510
+COM0132,urbana,Chocó,ninguna,No,2,técnico,1815719,bajo,regular,20240511
+COM0133,urbana,La Guajira,eléctrica,No,7,básico,1116117,alto,bueno,20240512
+COM0134,urbana,La Guajira,ninguna,No,7,técnico,1137566,bajo,bueno,20240513
+COM0135,rural,Chocó,solar,Sí,19,básico,651060,medio,malo,20240514
+COM0136,urbana,Chocó,gas,Sí,21,universitario,1456543,alto,malo,20240515
+COM0137,urbana,Cundinamarca,gas,No,14,técnico,394455,medio,malo,20240516
+COM0138,rural,Cundinamarca,ninguna,No,23,técnico,1809639,bajo,bueno,20240517
+COM0139,urbana,La Guajira,leña,No,6,básico,1523981,bajo,malo,20240518
+COM0140,rural,Antioquia,eólica,Sí,10,técnico,539646,alto,regular,20240519
+COM0141,rural,Chocó,eólica,Sí,6,técnico,489937,bajo,malo,20240520
+COM0142,urbana,Cundinamarca,eólica,No,3,universitario,772312,alto,regular,20240521
+COM0143,urbana,La Guajira,solar,No,11,técnico,1136188,alto,bueno,20240522
+COM0144,urbana,Cundinamarca,eólica,No,5,medio,685007,alto,regular,20240523
+COM0145,urbana,Chocó,gas,Sí,13,básico,361192,alto,regular,20240524
+COM0146,urbana,Chocó,solar,No,11,técnico,491758,alto,regular,20240525
+COM0147,rural,Nariño,eléctrica,No,10,básico,1135165,medio,bueno,20240526
+COM0148,urbana,Antioquia,eólica,No,18,básico,1583737,alto,bueno,20240527
+COM0149,urbana,Nariño,eólica,Sí,20,básico,1112425,medio,bueno,20240528
+COM0150,urbana,La Guajira,eléctrica,Sí,4,técnico,586287,bajo,bueno,20240529
+COM0151,rural,Cundinamarca,eólica,No,13,técnico,1347635,alto,malo,20240530
+COM0152,urbana,La Guajira,eléctrica,Sí,20,básico,1015637,bajo,bueno,20240531
+COM0153,urbana,Chocó,solar,Sí,23,medio,1455620,alto,regular,20240601
+COM0154,urbana,Nariño,gas,No,15,básico,1853749,medio,bueno,20240602
+COM0155,rural,Nariño,eléctrica,Sí,12,medio,481062,medio,malo,20240603
+COM0156,urbana,Nariño,leña,No,21,básico,756104,medio,malo,20240604
+COM0157,rural,La Guajira,eléctrica,Sí,21,universitario,369351,bajo,malo,20240605
+COM0158,rural,Chocó,eólica,No,19,básico,1839164,alto,regular,20240606
+COM0159,urbana,Cundinamarca,solar,No,21,básico,534085,bajo,bueno,20240607
+COM0160,rural,Cundinamarca,ninguna,Sí,3,técnico,1058171,medio,bueno,20240608
+COM0161,urbana,La Guajira,solar,Sí,10,medio,798095,bajo,bueno,20240609
+COM0162,rural,Nariño,ninguna,Sí,16,universitario,370309,medio,regular,20240610
+COM0163,rural,Antioquia,eléctrica,Sí,6,medio,1229950,medio,regular,20240611
+COM0164,urbana,La Guajira,gas,No,13,universitario,986093,medio,malo,20240612
+COM0165,urbana,La Guajira,leña,No,10,básico,1467732,alto,malo,20240613
+COM0166,rural,Chocó,solar,Sí,21,técnico,638144,alto,bueno,20240614
+COM0167,urbana,Cundinamarca,eólica,Sí,8,técnico,1790424,medio,regular,20240615
+COM0168,urbana,La Guajira,ninguna,Sí,22,medio,321576,bajo,regular,20240616
+COM0169,urbana,La Guajira,eólica,No,12,técnico,1876184,bajo,bueno,20240617
+COM0170,urbana,Nariño,gas,Sí,22,medio,966110,alto,bueno,20240618
+COM0171,rural,Nariño,ninguna,No,17,medio,927290,medio,malo,20240619
+COM0172,urbana,Antioquia,solar,No,10,universitario,1533111,bajo,malo,20240620
+COM0173,urbana,Chocó,eléctrica,No,14,medio,1375148,medio,malo,20240621
+COM0174,urbana,Antioquia,eólica,Sí,21,universitario,1335865,bajo,bueno,20240622
+COM0175,rural,Nariño,gas,No,18,técnico,1628668,alto,bueno,20240623
+COM0176,urbana,Cundinamarca,solar,Sí,0,medio,1868690,medio,malo,20240624
+COM0177,rural,Nariño,solar,Sí,3,medio,940816,medio,malo,20240625
+COM0178,urbana,Chocó,solar,No,13,básico,994186,bajo,regular,20240626
+COM0179,rural,Nariño,solar,No,13,medio,389051,bajo,regular,20240627
+COM0180,urbana,Chocó,ninguna,Sí,2,medio,1114299,bajo,malo,20240628
+COM0181,urbana,Chocó,solar,Sí,16,básico,1539879,medio,malo,20240629
+COM0182,urbana,Chocó,eólica,Sí,2,básico,503305,alto,regular,20240630
+COM0183,rural,Chocó,gas,Sí,15,técnico,1655398,alto,malo,20240701
+COM0184,rural,Chocó,ninguna,Sí,13,medio,757576,bajo,regular,20240702
+COM0185,urbana,Cundinamarca,solar,Sí,19,técnico,873722,alto,regular,20240703
+COM0186,rural,Antioquia,leña,Sí,12,técnico,366617,bajo,regular,20240704
+COM0187,rural,La Guajira,leña,No,14,básico,941857,alto,bueno,20240705
+COM0188,urbana,Antioquia,gas,No,13,universitario,1166164,medio,bueno,20240706
+COM0189,urbana,Chocó,eléctrica,No,23,técnico,810874,bajo,malo,20240707
+COM0190,urbana,Cundinamarca,eléctrica,Sí,18,universitario,1718368,alto,regular,20240708
+COM0191,urbana,Nariño,ninguna,No,5,medio,1430070,medio,bueno,20240709
+COM0192,rural,Cundinamarca,ninguna,No,9,básico,901513,alto,malo,20240710
+COM0193,rural,Chocó,ninguna,No,14,medio,382867,medio,malo,20240711
+COM0194,rural,Cundinamarca,eléctrica,No,20,medio,468600,medio,malo,20240712
+COM0195,urbana,Cundinamarca,leña,No,21,básico,1079957,alto,malo,20240713
+COM0196,urbana,Chocó,eléctrica,Sí,19,medio,1807394,alto,malo,20240714
+COM0197,rural,Cundinamarca,eólica,Sí,5,básico,1182693,medio,regular,20240715
+COM0198,rural,La Guajira,solar,No,22,universitario,915036,medio,malo,20240716
+COM0199,rural,La Guajira,ninguna,No,9,medio,554265,medio,regular,20240717
+COM0200,rural,Cundinamarca,leña,No,6,básico,819493,bajo,bueno,20240718
+COM0201,rural,Nariño,gas,Sí,21,técnico,464404,medio,malo,20240719
+COM0202,urbana,Chocó,gas,Sí,16,medio,1210913,bajo,bueno,20240720
+COM0203,urbana,La Guajira,solar,Sí,17,universitario,953817,medio,regular,20240721
+COM0204,rural,Nariño,leña,No,16,básico,1296433,bajo,regular,20240722
+COM0205,rural,Cundinamarca,eléctrica,No,8,medio,784353,medio,bueno,20240723
+COM0206,urbana,Nariño,eléctrica,Sí,9,medio,564395,medio,malo,20240724
+COM0207,urbana,Antioquia,eólica,Sí,9,medio,982387,medio,malo,20240725
+COM0208,rural,La Guajira,eólica,Sí,6,universitario,1445958,alto,bueno,20240726
+COM0209,urbana,Cundinamarca,eléctrica,No,15,básico,779767,alto,bueno,20240727
+COM0210,urbana,Chocó,gas,No,17,técnico,309583,medio,bueno,20240728
+COM0211,urbana,Cundinamarca,ninguna,No,5,técnico,874675,bajo,malo,20240729
+COM0212,rural,Chocó,gas,Sí,19,técnico,1633824,bajo,malo,20240730
+COM0213,rural,Cundinamarca,eólica,No,0,básico,836512,medio,malo,20240731
+COM0214,urbana,Nariño,solar,Sí,0,técnico,1147056,alto,bueno,20240801
+COM0215,rural,Nariño,eléctrica,No,11,universitario,1797850,bajo,malo,20240802
+COM0216,urbana,Nariño,eólica,Sí,20,básico,1576020,alto,regular,20240803
+COM0217,urbana,Antioquia,eólica,Sí,1,medio,1246803,bajo,bueno,20240804
+COM0218,rural,Chocó,ninguna,No,3,universitario,1689292,medio,malo,20240805
+COM0219,rural,Nariño,eléctrica,No,16,medio,1171901,alto,bueno,20240806
+COM0220,rural,Antioquia,ninguna,Sí,3,técnico,1815266,bajo,regular,20240807
+COM0221,rural,Chocó,eléctrica,No,10,universitario,1614861,medio,regular,20240808
+COM0222,urbana,Cundinamarca,ninguna,Sí,21,básico,978710,medio,bueno,20240809
+COM0223,urbana,Antioquia,gas,Sí,3,universitario,768298,medio,bueno,20240810
+COM0224,urbana,La Guajira,solar,Sí,0,medio,436149,alto,regular,20240811
+COM0225,urbana,Antioquia,solar,Sí,6,básico,870303,alto,bueno,20240812
+COM0226,urbana,Antioquia,eléctrica,Sí,17,universitario,1288651,medio,regular,20240813
+COM0227,rural,Chocó,leña,Sí,8,universitario,1276684,alto,regular,20240814
+COM0228,urbana,Cundinamarca,eólica,Sí,2,universitario,1520505,bajo,malo,20240815
+COM0229,rural,La Guajira,eólica,No,7,universitario,1056556,medio,bueno,20240816
+COM0230,rural,Nariño,eléctrica,Sí,23,básico,1539488,medio,bueno,20240817
+COM0231,rural,Nariño,ninguna,No,18,medio,1146334,alto,malo,20240818
+COM0232,urbana,Antioquia,leña,Sí,3,universitario,1354153,medio,regular,20240819
+COM0233,urbana,Chocó,gas,No,17,básico,1106434,bajo,bueno,20240820
+COM0234,urbana,Chocó,ninguna,Sí,19,medio,350711,alto,malo,20240821
+COM0235,urbana,Nariño,ninguna,Sí,10,universitario,863739,alto,malo,20240822
+COM0236,rural,La Guajira,eléctrica,Sí,13,medio,793027,medio,bueno,20240823
+COM0237,urbana,Cundinamarca,eléctrica,Sí,17,medio,1004463,medio,malo,20240824
+COM0238,urbana,La Guajira,eólica,Sí,15,básico,721863,medio,regular,20240825
+COM0239,rural,Cundinamarca,eléctrica,No,2,medio,859119,alto,malo,20240826
+COM0240,urbana,Nariño,eléctrica,No,14,básico,1597978,medio,regular,20240827
+COM0241,rural,Cundinamarca,eléctrica,No,3,universitario,544942,bajo,regular,20240828
+COM0242,rural,Chocó,eólica,No,4,medio,395119,medio,bueno,20240829
+COM0243,rural,Antioquia,gas,Sí,16,medio,1153262,medio,malo,20240830
+COM0244,urbana,Antioquia,gas,Sí,6,técnico,1691352,alto,regular,20240831
+COM0245,urbana,Nariño,eléctrica,Sí,15,universitario,1123265,medio,regular,20240901
+COM0246,rural,Chocó,eólica,Sí,13,universitario,1048224,alto,malo,20240902
+COM0247,urbana,La Guajira,gas,Sí,15,técnico,1342137,medio,regular,20240903
+COM0248,rural,Chocó,ninguna,Sí,6,técnico,1934418,bajo,malo,20240904
+COM0249,rural,Antioquia,gas,Sí,8,básico,350755,bajo,bueno,20240905
+COM0250,rural,Antioquia,gas,Sí,3,básico,1235210,alto,regular,20240906
+COM0251,urbana,Chocó,eólica,No,21,medio,1501988,alto,regular,20240907
+COM0252,urbana,Chocó,ninguna,No,10,medio,1151426,medio,malo,20240908
+COM0253,rural,Antioquia,eólica,Sí,1,medio,1936748,medio,malo,20240909
+COM0254,urbana,La Guajira,eléctrica,No,11,medio,1170793,bajo,malo,20240910
+COM0255,urbana,Nariño,solar,No,11,básico,1890346,medio,malo,20240911
+COM0256,urbana,Nariño,gas,Sí,3,universitario,1402801,bajo,regular,20240912
+COM0257,rural,Chocó,solar,Sí,17,medio,489921,alto,bueno,20240913
+COM0258,rural,Nariño,eólica,Sí,20,universitario,1947718,medio,bueno,20240914
+COM0259,urbana,Antioquia,eólica,No,6,medio,1914120,alto,bueno,20240915
+COM0260,urbana,Antioquia,eólica,No,0,técnico,540617,medio,bueno,20240916
+COM0261,rural,Chocó,solar,Sí,22,medio,1457297,bajo,malo,20240917
+COM0262,rural,Chocó,eólica,Sí,12,medio,905398,alto,regular,20240918
+COM0263,urbana,Chocó,eléctrica,No,5,medio,413606,alto,regular,20240919
+COM0264,urbana,La Guajira,eólica,Sí,5,básico,1887514,medio,regular,20240920
+COM0265,rural,Nariño,leña,Sí,11,técnico,1525766,alto,malo,20240921
+COM0266,rural,Chocó,solar,No,7,medio,1377506,bajo,regular,20240922
+COM0267,rural,Cundinamarca,leña,No,23,medio,1041067,alto,malo,20240923
+COM0268,rural,Cundinamarca,eólica,No,21,universitario,560102,alto,regular,20240924
+COM0269,urbana,Antioquia,eléctrica,No,18,técnico,1711120,medio,bueno,20240925
+COM0270,urbana,Nariño,gas,No,4,medio,1622521,alto,malo,20240926
+COM0271,rural,Chocó,ninguna,Sí,17,universitario,1924224,medio,regular,20240927
+COM0272,rural,Cundinamarca,ninguna,No,4,universitario,447631,medio,bueno,20240928
+COM0273,rural,Nariño,eólica,Sí,9,básico,1643054,alto,bueno,20240929
+COM0274,rural,Antioquia,eléctrica,No,0,universitario,536545,bajo,bueno,20240930
+COM0275,urbana,La Guajira,solar,Sí,9,medio,1361864,medio,malo,20241001
+COM0276,urbana,Nariño,leña,No,4,básico,1555878,alto,malo,20241002
+COM0277,rural,Nariño,leña,Sí,11,básico,580195,medio,regular,20241003
+COM0278,rural,La Guajira,leña,Sí,21,medio,1410291,bajo,bueno,20241004
+COM0279,rural,Nariño,solar,Sí,6,técnico,1359313,bajo,regular,20241005
+COM0280,rural,Antioquia,ninguna,Sí,8,universitario,1938004,medio,regular,20241006
+COM0281,rural,Antioquia,eléctrica,No,21,básico,1530623,bajo,bueno,20241007
+COM0282,urbana,La Guajira,solar,No,20,técnico,567291,alto,regular,20241008
+COM0283,urbana,Chocó,leña,Sí,11,medio,1923372,alto,malo,20241009
+COM0284,urbana,Cundinamarca,eólica,Sí,22,universitario,1662944,medio,regular,20241010
+COM0285,urbana,Chocó,gas,Sí,0,universitario,1630363,bajo,bueno,20241011
+COM0286,urbana,Nariño,solar,Sí,10,básico,1649687,alto,malo,20241012
+COM0287,urbana,Cundinamarca,solar,Sí,20,universitario,1316354,alto,malo,20241013
+COM0288,urbana,La Guajira,eléctrica,No,14,universitario,403535,alto,regular,20241014
+COM0289,urbana,La Guajira,eléctrica,Sí,1,universitario,1347861,medio,regular,20241015
+COM0290,urbana,Cundinamarca,solar,Sí,19,universitario,1301507,medio,malo,20241016
+COM0291,urbana,Antioquia,leña,Sí,6,medio,1645528,alto,regular,20241017
+COM0292,urbana,Cundinamarca,gas,Sí,20,técnico,1861014,alto,bueno,20241018
+COM0293,rural,Nariño,eléctrica,Sí,11,medio,1022648,bajo,regular,20241019
+COM0294,urbana,Antioquia,leña,No,21,medio,883247,bajo,regular,20241020
+COM0295,urbana,La Guajira,eólica,Sí,17,básico,695065,bajo,malo,20241021
+COM0296,urbana,Cundinamarca,eléctrica,Sí,2,universitario,630322,medio,regular,20241022
+COM0297,rural,Chocó,leña,Sí,6,medio,1022496,alto,regular,20241023
+COM0298,urbana,Chocó,leña,Sí,10,universitario,1540388,medio,regular,20241024
+COM0299,rural,Nariño,gas,Sí,17,medio,1460831,alto,bueno,20241025
+COM0300,urbana,Chocó,gas,No,11,medio,910610,bajo,regular,20241026
+COM0301,urbana,Cundinamarca,eólica,No,5,básico,1237687,bajo,bueno,20241027
+COM0302,urbana,Cundinamarca,leña,No,4,técnico,1857098,bajo,bueno,20241028
+COM0303,urbana,Chocó,ninguna,Sí,0,técnico,1349708,bajo,bueno,20241029
+COM0304,rural,Cundinamarca,leña,Sí,11,medio,1051972,alto,bueno,20241030
+COM0305,rural,Nariño,gas,Sí,10,básico,559427,bajo,malo,20241031
+COM0306,rural,Antioquia,ninguna,No,3,universitario,1780355,alto,bueno,20241101
+COM0307,urbana,Nariño,eléctrica,No,17,universitario,1834019,alto,regular,20241102
+COM0308,urbana,Nariño,eléctrica,Sí,3,medio,1981699,medio,bueno,20241103
+COM0309,rural,Cundinamarca,solar,Sí,16,técnico,442003,bajo,regular,20241104
+COM0310,urbana,Antioquia,gas,Sí,1,básico,1082516,bajo,bueno,20241105
+COM0311,urbana,Cundinamarca,solar,No,23,técnico,1946033,medio,malo,20241106
+COM0312,urbana,La Guajira,ninguna,No,21,universitario,560529,alto,bueno,20241107
+COM0313,urbana,Cundinamarca,gas,Sí,1,técnico,743855,bajo,bueno,20241108
+COM0314,rural,Cundinamarca,eólica,Sí,11,universitario,553608,alto,malo,20241109
+COM0315,rural,Cundinamarca,leña,No,5,básico,1058673,medio,bueno,20241110
+COM0316,rural,Antioquia,eólica,Sí,9,básico,1014261,alto,regular,20241111
+COM0317,urbana,Cundinamarca,ninguna,Sí,22,medio,1973281,bajo,bueno,20241112
+COM0318,urbana,Antioquia,gas,Sí,20,medio,1873908,alto,bueno,20241113
+COM0319,urbana,Chocó,ninguna,No,22,técnico,477763,alto,bueno,20241114
+COM0320,urbana,La Guajira,leña,Sí,15,básico,531807,bajo,malo,20241115
+COM0321,urbana,Antioquia,eléctrica,Sí,13,básico,324363,bajo,bueno,20241116
+COM0322,rural,Chocó,eléctrica,No,6,medio,1657414,alto,bueno,20241117
+COM0323,rural,Antioquia,ninguna,Sí,18,universitario,694798,alto,regular,20241118
+COM0324,urbana,Antioquia,solar,Sí,22,técnico,1284348,medio,bueno,20241119
+COM0325,rural,La Guajira,gas,Sí,16,técnico,1685049,bajo,bueno,20241120
+COM0326,rural,Nariño,gas,Sí,8,medio,301620,alto,bueno,20241121
+COM0327,urbana,Nariño,eléctrica,No,12,básico,1672944,bajo,bueno,20241122
+COM0328,rural,Antioquia,eólica,Sí,21,medio,1798447,medio,regular,20241123
+COM0329,urbana,Cundinamarca,leña,Sí,4,medio,1443995,alto,regular,20241124
+COM0330,urbana,Chocó,eólica,No,22,medio,992894,alto,malo,20241125
+COM0331,urbana,Cundinamarca,eólica,No,4,medio,1845288,alto,bueno,20241126
+COM0332,rural,Cundinamarca,ninguna,No,9,universitario,480324,bajo,malo,20241127
+COM0333,urbana,Antioquia,eléctrica,Sí,20,universitario,1666529,medio,malo,20241128
+COM0334,urbana,Antioquia,eléctrica,Sí,9,básico,1895123,bajo,bueno,20241129
+COM0335,urbana,Antioquia,eléctrica,No,6,medio,320655,alto,regular,20241130
+COM0336,urbana,Antioquia,ninguna,Sí,14,universitario,1249133,medio,regular,20241201
+COM0337,rural,Nariño,solar,No,6,básico,750400,alto,bueno,20241202
+COM0338,rural,Antioquia,eólica,No,14,medio,1370178,alto,bueno,20241203
+COM0339,urbana,Nariño,ninguna,No,2,técnico,1172377,bajo,regular,20241204
+COM0340,urbana,Nariño,gas,Sí,18,universitario,966470,alto,bueno,20241205
+COM0341,urbana,Antioquia,leña,Sí,9,básico,1691538,medio,bueno,20241206
+COM0342,urbana,La Guajira,solar,No,14,técnico,1227699,alto,bueno,20241207
+COM0343,urbana,Chocó,gas,Sí,2,medio,825825,alto,regular,20241208
+COM0344,urbana,Cundinamarca,eólica,Sí,5,medio,710354,bajo,malo,20241209
+COM0345,urbana,Nariño,eléctrica,No,11,medio,1001562,medio,malo,20241210
+COM0346,rural,Chocó,eólica,No,14,universitario,471236,bajo,bueno,20241211
+COM0347,rural,La Guajira,ninguna,Sí,5,básico,1212977,alto,regular,20241212
+COM0348,urbana,Cundinamarca,leña,Sí,12,técnico,389743,bajo,bueno,20241213
+COM0349,urbana,Cundinamarca,ninguna,Sí,18,básico,747875,bajo,regular,20241214
+COM0350,rural,Nariño,solar,No,2,universitario,1434731,bajo,bueno,20241215
+COM0351,urbana,Antioquia,solar,No,7,básico,1438422,bajo,regular,20241216
+COM0352,rural,La Guajira,leña,Sí,7,universitario,1058795,alto,regular,20241217
+COM0353,rural,Nariño,gas,Sí,22,medio,1641282,alto,malo,20241218
+COM0354,urbana,La Guajira,gas,No,19,técnico,1114468,medio,bueno,20241219
+COM0355,urbana,Antioquia,solar,Sí,14,medio,1160665,bajo,malo,20241220
+COM0356,rural,Antioquia,solar,Sí,3,básico,907337,bajo,malo,20241221
+COM0357,urbana,Nariño,eléctrica,No,18,medio,539647,medio,regular,20241222
+COM0358,urbana,Antioquia,gas,Sí,20,técnico,1679401,bajo,bueno,20241223
+COM0359,rural,Chocó,leña,No,2,medio,589962,medio,regular,20241224
+COM0360,urbana,Cundinamarca,gas,Sí,12,técnico,1148964,alto,regular,20241225
+COM0361,urbana,Nariño,eléctrica,Sí,7,técnico,1296140,medio,regular,20241226
+COM0362,rural,La Guajira,ninguna,No,22,medio,619849,bajo,bueno,20241227
+COM0363,urbana,Chocó,solar,Sí,15,universitario,844392,medio,bueno,20241228
+COM0364,urbana,Nariño,solar,No,12,básico,686480,alto,regular,20241229
+COM0365,rural,Antioquia,eléctrica,No,2,universitario,1975363,bajo,bueno,20241230
+COM0366,urbana,Antioquia,leña,Sí,15,universitario,1145457,alto,regular,20241231
+COM0367,rural,Antioquia,solar,Sí,8,medio,724632,alto,bueno,20250101
+COM0368,rural,Antioquia,eólica,Sí,13,básico,1521660,medio,bueno,20250102
+COM0369,urbana,La Guajira,solar,Sí,12,básico,1872732,alto,malo,20250103
+COM0370,urbana,Chocó,eólica,Sí,20,universitario,1809837,bajo,regular,20250104
+COM0371,urbana,Cundinamarca,eléctrica,Sí,6,medio,1658990,alto,malo,20250105
+COM0372,urbana,La Guajira,eléctrica,Sí,14,básico,1551717,alto,malo,20250106
+COM0373,urbana,La Guajira,solar,No,6,universitario,943703,medio,regular,20250107
+COM0374,rural,Cundinamarca,gas,No,5,básico,1791625,alto,regular,20250108
+COM0375,urbana,Cundinamarca,eólica,No,1,medio,1543292,medio,bueno,20250109
+COM0376,urbana,Antioquia,leña,Sí,8,medio,1953070,medio,regular,20250110
+COM0377,rural,La Guajira,solar,Sí,21,medio,1680188,bajo,malo,20250111
+COM0378,urbana,Nariño,leña,No,23,básico,1330403,bajo,malo,20250112
+COM0379,rural,Cundinamarca,solar,Sí,16,técnico,1539121,bajo,regular,20250113
+COM0380,urbana,Cundinamarca,gas,Sí,4,básico,1263313,bajo,malo,20250114
+COM0381,urbana,Chocó,gas,No,11,técnico,731544,medio,bueno,20250115
+COM0382,rural,Nariño,gas,No,0,medio,1778576,alto,malo,20250116
+COM0383,rural,Nariño,ninguna,Sí,9,universitario,1372299,bajo,bueno,20250117
+COM0384,rural,Cundinamarca,gas,Sí,10,técnico,1147078,bajo,malo,20250118
+COM0385,rural,Antioquia,eléctrica,No,15,medio,1021615,bajo,bueno,20250119
+COM0386,rural,Chocó,eléctrica,No,13,medio,1872938,alto,bueno,20250120
+COM0387,urbana,Nariño,ninguna,No,7,técnico,1637218,bajo,regular,20250121
+COM0388,urbana,Cundinamarca,eólica,No,23,universitario,1969745,alto,bueno,20250122
+COM0389,rural,Nariño,leña,No,16,medio,1762333,medio,regular,20250123
+COM0390,rural,Chocó,solar,Sí,17,técnico,870217,medio,malo,20250124
+COM0391,rural,Chocó,solar,Sí,11,universitario,423199,medio,malo,20250125
+COM0392,urbana,La Guajira,ninguna,No,16,universitario,1580101,alto,malo,20250126
+COM0393,urbana,Cundinamarca,eléctrica,No,13,medio,1636748,bajo,bueno,20250127
+COM0394,rural,Chocó,solar,No,15,básico,329545,bajo,malo,20250128
+COM0395,urbana,La Guajira,eléctrica,Sí,13,básico,1952433,bajo,malo,20250129
+COM0396,rural,La Guajira,eólica,Sí,8,medio,331673,bajo,regular,20250130
+COM0397,rural,Nariño,leña,No,3,universitario,724190,bajo,regular,20250131
+COM0398,urbana,Nariño,eólica,No,22,medio,752115,alto,malo,20250201
+COM0399,rural,La Guajira,ninguna,No,10,técnico,1764889,medio,malo,20250202
+COM0400,rural,Nariño,gas,No,5,básico,1188943,bajo,bueno,20250203
+COM0401,urbana,Chocó,gas,No,14,técnico,1703864,medio,bueno,20250204
+COM0402,rural,Antioquia,gas,No,4,medio,1675544,alto,malo,20250205
+COM0403,urbana,Chocó,eólica,No,10,medio,323525,alto,regular,20250206
+COM0404,rural,La Guajira,solar,No,17,universitario,882092,bajo,malo,20250207
+COM0405,urbana,La Guajira,leña,No,12,universitario,446115,alto,bueno,20250208
+COM0406,rural,Chocó,gas,Sí,10,universitario,866134,medio,regular,20250209
+COM0407,urbana,Nariño,ninguna,Sí,13,técnico,1425837,bajo,regular,20250210
+COM0408,urbana,Nariño,ninguna,No,17,universitario,1057600,bajo,bueno,20250211
+COM0409,rural,La Guajira,gas,Sí,18,medio,800827,medio,malo,20250212
+COM0410,urbana,Cundinamarca,gas,Sí,23,universitario,1532676,bajo,malo,20250213
+COM0411,urbana,Nariño,leña,Sí,14,básico,307265,bajo,malo,20250214
+COM0412,rural,Chocó,gas,Sí,8,universitario,1109195,medio,bueno,20250215
+COM0413,rural,Nariño,leña,Sí,7,técnico,1555300,bajo,regular,20250216
+COM0414,urbana,Chocó,ninguna,Sí,19,básico,315733,bajo,bueno,20250217
+COM0415,rural,La Guajira,gas,No,0,básico,1198628,medio,malo,20250218
+COM0416,urbana,Nariño,eólica,Sí,3,básico,1963902,alto,bueno,20250219
+COM0417,urbana,Chocó,eólica,Sí,13,técnico,599564,medio,regular,20250220
+COM0418,urbana,La Guajira,ninguna,Sí,1,medio,1326281,bajo,bueno,20250221
+COM0419,rural,Cundinamarca,leña,No,15,universitario,964607,medio,malo,20250222
+COM0420,rural,Chocó,eólica,Sí,2,básico,758365,bajo,regular,20250223
+COM0421,rural,Cundinamarca,leña,No,7,básico,1369634,bajo,bueno,20250224
+COM0422,rural,Cundinamarca,eólica,No,5,básico,546301,medio,bueno,20250225
+COM0423,urbana,Antioquia,eólica,No,15,medio,1645649,bajo,regular,20250226
+COM0424,urbana,Nariño,leña,Sí,23,medio,1301675,alto,regular,20250227
+COM0425,urbana,Chocó,solar,No,15,técnico,462434,bajo,malo,20250228
+COM0426,urbana,Cundinamarca,eólica,Sí,6,medio,910777,medio,regular,20250301
+COM0427,urbana,Antioquia,gas,No,12,universitario,1957528,alto,malo,20250302
+COM0428,rural,La Guajira,ninguna,No,12,técnico,377597,alto,bueno,20250303
+COM0429,urbana,Chocó,solar,Sí,4,técnico,1345384,bajo,malo,20250304
+COM0430,urbana,Cundinamarca,leña,Sí,19,universitario,378209,medio,bueno,20250305
+COM0431,urbana,Nariño,solar,Sí,21,universitario,1541517,bajo,regular,20250306
+COM0432,rural,Antioquia,eléctrica,No,17,universitario,924152,bajo,bueno,20250307
+COM0433,rural,Cundinamarca,eléctrica,Sí,14,técnico,448620,medio,regular,20250308
+COM0434,urbana,Nariño,eólica,No,17,técnico,1756870,medio,bueno,20250309
+COM0435,urbana,Cundinamarca,eólica,Sí,1,técnico,1747211,bajo,bueno,20250310
+COM0436,rural,Chocó,gas,No,9,universitario,466562,alto,bueno,20250311
+COM0437,urbana,Chocó,ninguna,No,22,universitario,507158,bajo,bueno,20250312
+COM0438,rural,Chocó,solar,No,12,básico,939446,alto,malo,20250313
+COM0439,rural,Antioquia,eléctrica,No,17,medio,1276264,bajo,bueno,20250314
+COM0440,urbana,Chocó,eólica,Sí,14,básico,1350044,medio,malo,20250315
+COM0441,urbana,Nariño,ninguna,Sí,11,universitario,586453,alto,regular,20250316
+COM0442,rural,Cundinamarca,solar,No,14,técnico,1307787,medio,regular,20250317
+COM0443,urbana,La Guajira,eólica,Sí,12,universitario,1420831,medio,malo,20250318
+COM0444,urbana,Nariño,eólica,Sí,17,medio,1168331,medio,regular,20250319
+COM0445,rural,Nariño,eléctrica,Sí,14,básico,1901582,medio,regular,20250320
+COM0446,rural,Chocó,eléctrica,Sí,22,básico,525409,medio,bueno,20250321
+COM0447,rural,Antioquia,eólica,Sí,10,técnico,539967,bajo,bueno,20250322
+COM0448,rural,Cundinamarca,leña,No,18,básico,993201,alto,bueno,20250323
+COM0449,urbana,Antioquia,eólica,Sí,2,básico,1291052,bajo,malo,20250324
+COM0450,urbana,Cundinamarca,ninguna,No,6,universitario,1038925,bajo,malo,20250325
+COM0451,rural,Cundinamarca,eólica,Sí,20,básico,1264164,bajo,regular,20250326
+COM0452,urbana,Antioquia,gas,No,13,básico,668697,medio,bueno,20250327
+COM0453,urbana,Nariño,gas,Sí,13,básico,1136713,bajo,malo,20250328
+COM0454,rural,Cundinamarca,gas,No,21,técnico,675595,alto,malo,20250329
+COM0455,urbana,Antioquia,leña,No,12,técnico,1595689,bajo,bueno,20250330
+COM0456,urbana,Cundinamarca,leña,Sí,11,universitario,1745687,medio,malo,20250331
+COM0457,urbana,La Guajira,eólica,No,23,básico,882314,alto,bueno,20250401
+COM0458,urbana,Nariño,gas,No,8,técnico,1915832,alto,regular,20250402
+COM0459,urbana,Chocó,leña,No,0,técnico,708548,alto,regular,20250403
+COM0460,urbana,Cundinamarca,eléctrica,No,18,universitario,445693,alto,regular,20250404
+COM0461,urbana,La Guajira,eólica,Sí,10,medio,1949734,bajo,bueno,20250405
+COM0462,rural,Chocó,ninguna,No,22,básico,1891038,medio,malo,20250406
+COM0463,rural,Chocó,solar,Sí,21,técnico,1210789,alto,regular,20250407
+COM0464,urbana,Cundinamarca,eólica,Sí,22,universitario,1185621,alto,regular,20250408
+COM0465,rural,Antioquia,solar,No,23,universitario,864790,medio,regular,20250409
+COM0466,urbana,Cundinamarca,gas,Sí,21,universitario,598818,bajo,malo,20250410
+COM0467,urbana,La Guajira,solar,No,18,técnico,861548,alto,malo,20250411
+COM0468,rural,Chocó,gas,No,17,básico,1260002,bajo,bueno,20250412
+COM0469,urbana,Cundinamarca,eléctrica,No,11,medio,1004824,bajo,regular,20250413
+COM0470,rural,Antioquia,solar,No,22,básico,896093,bajo,malo,20250414
+COM0471,urbana,Cundinamarca,eólica,Sí,0,universitario,495991,bajo,bueno,20250415
+COM0472,rural,Nariño,gas,Sí,18,universitario,485541,alto,regular,20250416
+COM0473,urbana,Antioquia,eólica,Sí,19,medio,317194,alto,malo,20250417
+COM0474,rural,La Guajira,leña,Sí,16,básico,982171,bajo,malo,20250418
+COM0475,urbana,Chocó,gas,Sí,4,universitario,1158809,bajo,bueno,20250419
+COM0476,rural,Cundinamarca,solar,Sí,2,universitario,1867529,medio,regular,20250420
+COM0477,urbana,Antioquia,gas,No,1,básico,868011,medio,regular,20250421
+COM0478,urbana,Nariño,eólica,No,2,universitario,1579984,medio,malo,20250422
+COM0479,rural,Antioquia,eléctrica,Sí,7,básico,768451,alto,regular,20250423
+COM0480,urbana,Nariño,gas,No,15,universitario,1590689,medio,bueno,20250424
+COM0481,rural,La Guajira,solar,Sí,5,básico,1424874,alto,malo,20250425
+COM0482,rural,Chocó,leña,Sí,12,medio,883526,alto,malo,20250426
+COM0483,urbana,La Guajira,ninguna,No,22,universitario,559425,alto,bueno,20250427
+COM0484,rural,Cundinamarca,eléctrica,No,21,medio,1978297,alto,malo,20250428
+COM0485,urbana,Antioquia,leña,No,21,universitario,810609,medio,regular,20250429
+COM0486,rural,Nariño,gas,Sí,15,universitario,1455668,bajo,regular,20250430
+COM0487,urbana,Nariño,eólica,No,15,técnico,1612867,bajo,malo,20250501
+COM0488,urbana,Antioquia,eólica,No,2,básico,1578567,bajo,bueno,20250502
+COM0489,rural,Antioquia,solar,No,12,medio,600589,medio,bueno,20250503
+COM0490,rural,Cundinamarca,eólica,No,13,medio,1009163,bajo,regular,20250504
+COM0491,urbana,La Guajira,eléctrica,No,7,medio,1540756,medio,bueno,20250505
+COM0492,rural,Nariño,eólica,No,11,básico,930458,medio,malo,20250506
+COM0493,urbana,Cundinamarca,solar,No,22,técnico,647761,medio,malo,20250507
+COM0494,urbana,La Guajira,ninguna,No,22,medio,513482,bajo,regular,20250508
+COM0495,urbana,Cundinamarca,gas,No,21,básico,1139934,bajo,regular,20250509
+COM0496,urbana,Nariño,gas,Sí,20,universitario,1989980,bajo,regular,20250510
+COM0497,urbana,Antioquia,eólica,No,7,medio,1124187,alto,bueno,20250511
+COM0498,urbana,Antioquia,leña,Sí,20,medio,1095911,medio,malo,20250512
+COM0499,rural,La Guajira,gas,Sí,8,técnico,899649,alto,malo,20250513
+COM0500,rural,Chocó,ninguna,No,0,medio,728910,medio,malo,20250514
+COM0501,rural,La Guajira,eólica,No,5,medio,1472808,bajo,regular,20250515
+COM0502,urbana,Chocó,solar,No,22,universitario,381171,medio,malo,20250516
+COM0503,urbana,Cundinamarca,ninguna,Sí,18,básico,676295,medio,bueno,20250517
+COM0504,rural,Cundinamarca,eólica,Sí,22,básico,386296,alto,bueno,20250518
+COM0505,rural,Nariño,ninguna,Sí,10,técnico,1489138,medio,malo,20250519
+COM0506,urbana,Chocó,gas,No,10,universitario,452324,bajo,regular,20250520
+COM0507,rural,Nariño,solar,No,22,básico,798506,medio,malo,20250521
+COM0508,rural,Antioquia,eólica,No,12,universitario,962222,medio,bueno,20250522
+COM0509,rural,Chocó,eléctrica,No,10,básico,541535,medio,bueno,20250523
+COM0510,rural,La Guajira,solar,No,17,universitario,1680679,alto,bueno,20250524
+COM0511,rural,Antioquia,eléctrica,No,22,técnico,1752242,medio,malo,20250525
+COM0512,urbana,Antioquia,ninguna,Sí,14,medio,1666742,medio,bueno,20250526
+COM0513,rural,La Guajira,leña,Sí,0,técnico,1083258,alto,regular,20250527
+COM0514,rural,Antioquia,solar,No,20,básico,1520575,alto,malo,20250528
+COM0515,urbana,Chocó,ninguna,No,6,técnico,1055737,alto,malo,20250529
+COM0516,urbana,Nariño,eléctrica,Sí,22,medio,1305594,alto,bueno,20250530
+COM0517,urbana,Antioquia,gas,No,12,técnico,1660573,bajo,bueno,20250531
+COM0518,rural,Chocó,gas,Sí,11,básico,1380402,bajo,regular,20250601
+COM0519,rural,Cundinamarca,leña,Sí,17,básico,896649,medio,malo,20250602
+COM0520,urbana,Chocó,solar,No,23,técnico,540028,bajo,bueno,20250603
+COM0521,urbana,Nariño,solar,No,18,medio,1688710,medio,regular,20250604
+COM0522,urbana,Chocó,solar,No,14,técnico,1700507,bajo,bueno,20250605
+COM0523,rural,La Guajira,ninguna,Sí,7,medio,1565832,alto,malo,20250606
+COM0524,rural,Nariño,leña,Sí,18,universitario,340736,alto,bueno,20250607
+COM0525,rural,Cundinamarca,solar,No,9,medio,1635250,bajo,malo,20250608
+COM0526,urbana,La Guajira,ninguna,No,6,universitario,509124,bajo,bueno,20250609
+COM0527,urbana,Chocó,gas,Sí,17,técnico,1526706,medio,malo,20250610
+COM0528,urbana,Nariño,eléctrica,No,15,medio,930368,medio,regular,20250611
+COM0529,urbana,Cundinamarca,ninguna,Sí,19,universitario,767310,medio,malo,20250612
+COM0530,rural,La Guajira,gas,No,5,universitario,1684975,alto,regular,20250613
+COM0531,rural,Cundinamarca,gas,No,8,universitario,960246,alto,malo,20250614
+COM0532,rural,Chocó,eléctrica,Sí,20,básico,688742,alto,regular,20250615
+COM0533,rural,Cundinamarca,gas,Sí,12,técnico,524793,alto,bueno,20250616
+COM0534,urbana,Antioquia,leña,No,20,universitario,942911,medio,malo,20250617
+COM0535,rural,La Guajira,eléctrica,No,7,medio,1648107,alto,bueno,20250618
+COM0536,rural,Cundinamarca,gas,No,15,universitario,976935,alto,regular,20250619
+COM0537,rural,Chocó,eólica,No,12,básico,1985124,alto,malo,20250620
+COM0538,urbana,Chocó,ninguna,No,12,técnico,1326153,alto,malo,20250621
+COM0539,urbana,Cundinamarca,gas,No,16,básico,732859,bajo,bueno,20250622
+COM0540,urbana,Chocó,leña,Sí,22,básico,1802148,medio,malo,20250623
+COM0541,rural,Nariño,solar,Sí,19,básico,701072,medio,malo,20250624
+COM0542,rural,Nariño,gas,Sí,4,medio,731385,alto,bueno,20250625
+COM0543,urbana,Nariño,solar,Sí,21,técnico,991150,bajo,malo,20250626
+COM0544,rural,Antioquia,eólica,No,20,técnico,1641708,medio,bueno,20250627
+COM0545,rural,Cundinamarca,gas,Sí,16,medio,1851771,medio,bueno,20250628
+COM0546,urbana,Antioquia,eléctrica,No,8,técnico,1687168,alto,bueno,20250629
+COM0547,urbana,Chocó,solar,No,1,básico,1256010,alto,bueno,20250630
+COM0548,rural,Antioquia,eólica,No,17,técnico,1724150,medio,bueno,20250701
+COM0549,urbana,Chocó,eléctrica,Sí,8,medio,1043264,medio,regular,20250702
+COM0550,rural,Chocó,eléctrica,Sí,5,básico,760522,bajo,regular,20250703
+COM0551,urbana,La Guajira,eléctrica,Sí,10,medio,965329,medio,bueno,20250704
+COM0552,rural,Nariño,eléctrica,Sí,5,universitario,574548,medio,regular,20250705
+COM0553,urbana,Chocó,gas,Sí,5,básico,1750781,alto,regular,20250706
+COM0554,urbana,La Guajira,ninguna,No,12,básico,758521,medio,malo,20250707
+COM0555,rural,Nariño,gas,No,10,técnico,1777775,alto,bueno,20250708
+COM0556,urbana,Chocó,gas,No,13,básico,470534,medio,regular,20250709
+COM0557,urbana,Chocó,eólica,No,1,medio,581504,medio,malo,20250710
+COM0558,urbana,Antioquia,eólica,Sí,7,técnico,1172089,medio,malo,20250711
+COM0559,rural,Antioquia,ninguna,No,2,universitario,719503,bajo,bueno,20250712
+COM0560,rural,Nariño,eólica,No,22,medio,496544,alto,bueno,20250713
+COM0561,rural,Chocó,leña,Sí,20,universitario,1595088,bajo,malo,20250714
+COM0562,urbana,Cundinamarca,ninguna,No,2,universitario,1382736,medio,bueno,20250715
+COM0563,urbana,Antioquia,eólica,Sí,0,universitario,1617509,bajo,bueno,20250716
+COM0564,urbana,Nariño,ninguna,No,23,básico,458253,alto,malo,20250717
+COM0565,urbana,Chocó,gas,No,18,medio,969745,medio,malo,20250718
+COM0566,urbana,Chocó,gas,Sí,17,medio,1414217,bajo,bueno,20250719
+COM0567,urbana,Cundinamarca,ninguna,No,16,básico,1959537,bajo,regular,20250720
+COM0568,urbana,Nariño,leña,No,19,técnico,1579898,alto,bueno,20250721
+COM0569,rural,Chocó,leña,No,23,universitario,567688,bajo,regular,20250722
+COM0570,urbana,Antioquia,ninguna,Sí,12,medio,1071143,alto,malo,20250723
+COM0571,urbana,Cundinamarca,eólica,No,2,básico,706491,medio,regular,20250724
+COM0572,rural,Nariño,solar,Sí,0,universitario,887536,medio,malo,20250725
+COM0573,urbana,Cundinamarca,leña,Sí,3,técnico,596694,bajo,bueno,20250726
+COM0574,rural,Antioquia,eléctrica,Sí,12,técnico,1215356,medio,bueno,20250727
+COM0575,rural,Nariño,gas,No,16,universitario,1761433,medio,malo,20250728
+COM0576,rural,Cundinamarca,ninguna,No,10,técnico,1551397,bajo,malo,20250729
+COM0577,urbana,La Guajira,eléctrica,No,1,medio,1080237,medio,malo,20250730
+COM0578,rural,Antioquia,ninguna,No,15,medio,1626325,bajo,bueno,20250731
+COM0579,urbana,Antioquia,gas,Sí,1,medio,796389,alto,bueno,20250801
+COM0580,urbana,Antioquia,gas,Sí,18,técnico,350713,alto,regular,20250802
+COM0581,urbana,La Guajira,leña,Sí,22,medio,1762182,alto,malo,20250803
+COM0582,rural,La Guajira,leña,Sí,18,básico,1686123,bajo,regular,20250804
+COM0583,urbana,Chocó,eléctrica,Sí,15,medio,1144898,bajo,bueno,20250805
+COM0584,urbana,Cundinamarca,ninguna,Sí,21,medio,1876845,medio,regular,20250806
+COM0585,rural,Chocó,gas,Sí,18,técnico,1288722,medio,regular,20250807
+COM0586,urbana,Cundinamarca,eléctrica,Sí,8,medio,1729958,medio,bueno,20250808
+COM0587,urbana,La Guajira,solar,Sí,0,universitario,395335,medio,bueno,20250809
+COM0588,urbana,La Guajira,eléctrica,Sí,9,básico,407441,medio,malo,20250810
+COM0589,urbana,Chocó,eólica,No,18,técnico,1365560,bajo,regular,20250811
+COM0590,urbana,Nariño,eléctrica,No,0,básico,1998444,bajo,bueno,20250812
+COM0591,urbana,Chocó,eólica,No,1,universitario,1197748,alto,bueno,20250813
+COM0592,rural,Cundinamarca,eólica,Sí,15,técnico,715976,alto,regular,20250814
+COM0593,urbana,Chocó,eólica,Sí,11,técnico,956884,alto,bueno,20250815
+COM0594,urbana,Antioquia,solar,No,7,medio,942742,alto,malo,20250816
+COM0595,rural,Cundinamarca,eléctrica,Sí,22,básico,1397978,bajo,malo,20250817
+COM0596,urbana,Cundinamarca,eléctrica,Sí,17,universitario,391656,bajo,regular,20250818
+COM0597,rural,Nariño,solar,Sí,1,universitario,365614,bajo,malo,20250819
+COM0598,urbana,La Guajira,gas,Sí,12,técnico,466963,medio,bueno,20250820
+COM0599,urbana,Cundinamarca,leña,Sí,5,medio,653153,medio,bueno,20250821
+COM0600,urbana,La Guajira,eléctrica,Sí,20,técnico,733048,alto,bueno,20250822
+COM0601,urbana,Chocó,leña,No,5,técnico,1656556,medio,bueno,20250823
+COM0602,urbana,Antioquia,ninguna,Sí,8,técnico,1287938,bajo,regular,20250824
+COM0603,urbana,Nariño,ninguna,Sí,15,técnico,1083077,alto,malo,20250825
+COM0604,urbana,La Guajira,solar,No,10,universitario,1236066,alto,malo,20250826
+COM0605,urbana,Cundinamarca,ninguna,Sí,6,universitario,1282014,medio,bueno,20250827
+COM0606,urbana,La Guajira,ninguna,Sí,9,técnico,1162839,alto,regular,20250828
+COM0607,urbana,Cundinamarca,gas,No,9,técnico,1094042,medio,bueno,20250829
+COM0608,urbana,La Guajira,gas,Sí,19,medio,1982245,medio,bueno,20250830
+COM0609,urbana,Cundinamarca,gas,Sí,17,técnico,1834710,alto,regular,20250831
+COM0610,rural,Chocó,ninguna,Sí,23,universitario,1364367,medio,regular,20250901
+COM0611,urbana,Cundinamarca,solar,Sí,19,básico,1406623,medio,bueno,20250902
+COM0612,rural,Cundinamarca,eólica,No,8,universitario,1842640,medio,malo,20250903
+COM0613,rural,Antioquia,eólica,No,14,medio,534898,medio,bueno,20250904
+COM0614,urbana,Cundinamarca,leña,Sí,3,universitario,761122,alto,malo,20250905
+COM0615,rural,Antioquia,eólica,No,7,básico,975025,bajo,malo,20250906
+COM0616,rural,Nariño,eólica,Sí,8,técnico,370246,bajo,regular,20250907
+COM0617,urbana,Antioquia,gas,Sí,12,básico,1545512,medio,regular,20250908
+COM0618,urbana,Chocó,gas,No,8,técnico,1583531,medio,bueno,20250909
+COM0619,rural,Antioquia,ninguna,Sí,3,técnico,648292,medio,malo,20250910
+COM0620,rural,Nariño,leña,Sí,16,universitario,870178,bajo,malo,20250911
+COM0621,urbana,Chocó,eléctrica,Sí,15,universitario,1748586,medio,bueno,20250912
+COM0622,urbana,La Guajira,leña,Sí,14,universitario,1905752,alto,bueno,20250913
+COM0623,urbana,La Guajira,leña,Sí,2,medio,1486397,alto,bueno,20250914
+COM0624,urbana,Antioquia,solar,No,19,universitario,870819,alto,regular,20250915
+COM0625,rural,Antioquia,ninguna,Sí,4,medio,1107040,bajo,bueno,20250916
+COM0626,urbana,Nariño,solar,Sí,22,universitario,643130,medio,bueno,20250917
+COM0627,urbana,Nariño,leña,Sí,4,técnico,1337886,medio,malo,20250918
+COM0628,rural,Cundinamarca,leña,No,19,medio,646140,medio,bueno,20250919
+COM0629,urbana,Nariño,leña,No,14,básico,1928881,bajo,malo,20250920
+COM0630,urbana,Cundinamarca,eólica,No,17,medio,1845739,bajo,malo,20250921
+COM0631,rural,Chocó,solar,No,14,medio,357676,bajo,regular,20250922
+COM0632,rural,Antioquia,leña,No,1,básico,1884424,bajo,bueno,20250923
+COM0633,urbana,Chocó,gas,Sí,12,medio,1796193,alto,bueno,20250924
+COM0634,urbana,Nariño,ninguna,Sí,3,técnico,1399044,bajo,malo,20250925
+COM0635,urbana,Chocó,ninguna,No,9,universitario,1333388,bajo,regular,20250926
+COM0636,urbana,Chocó,gas,No,12,básico,987823,bajo,regular,20250927
+COM0637,urbana,Chocó,ninguna,No,9,universitario,1249167,medio,bueno,20250928
+COM0638,urbana,Nariño,eólica,Sí,8,técnico,1286210,medio,malo,20250929
+COM0639,urbana,Chocó,eólica,Sí,7,básico,751989,medio,bueno,20250930
+COM0640,urbana,Cundinamarca,eléctrica,Sí,2,universitario,1119555,alto,bueno,20251001
+COM0641,urbana,Nariño,eléctrica,No,15,universitario,1967210,alto,bueno,20251002
+COM0642,urbana,Chocó,eléctrica,Sí,13,técnico,965078,bajo,bueno,20251003
+COM0643,urbana,Nariño,ninguna,Sí,8,universitario,1344281,medio,malo,20251004
+COM0644,urbana,La Guajira,eólica,No,20,técnico,1017997,alto,regular,20251005
+COM0645,urbana,Cundinamarca,eólica,Sí,10,medio,1279874,medio,bueno,20251006
+COM0646,rural,Chocó,eólica,No,2,técnico,347599,alto,bueno,20251007
+COM0647,urbana,La Guajira,gas,Sí,4,medio,448469,alto,bueno,20251008
+COM0648,rural,La Guajira,eólica,Sí,9,básico,540270,bajo,bueno,20251009
+COM0649,rural,Nariño,gas,Sí,12,universitario,1393982,bajo,regular,20251010
+COM0650,urbana,La Guajira,eléctrica,No,3,técnico,1416136,alto,regular,20251011
+COM0651,urbana,Cundinamarca,eléctrica,Sí,23,técnico,816394,bajo,regular,20251012
+COM0652,urbana,Cundinamarca,ninguna,Sí,12,universitario,1977007,alto,regular,20251013
+COM0653,urbana,Antioquia,eléctrica,No,11,universitario,820112,alto,bueno,20251014
+COM0654,rural,Cundinamarca,ninguna,Sí,4,básico,1493151,medio,malo,20251015
+COM0655,urbana,La Guajira,leña,No,9,básico,1403519,bajo,regular,20251016
+COM0656,urbana,Cundinamarca,leña,No,23,técnico,1424415,bajo,regular,20251017
+COM0657,urbana,Nariño,solar,Sí,8,básico,906962,bajo,bueno,20251018
+COM0658,urbana,Antioquia,ninguna,No,19,medio,849633,medio,bueno,20251019
+COM0659,rural,La Guajira,solar,Sí,6,básico,1598071,medio,bueno,20251020
+COM0660,urbana,Antioquia,solar,No,1,básico,1398966,medio,bueno,20251021
+COM0661,urbana,La Guajira,leña,Sí,21,técnico,621701,bajo,malo,20251022
+COM0662,rural,Nariño,ninguna,No,23,medio,1282558,bajo,malo,20251023
+COM0663,rural,Antioquia,leña,Sí,22,básico,1350482,bajo,regular,20251024
+COM0664,urbana,Chocó,solar,No,6,medio,1257671,medio,malo,20251025
+COM0665,urbana,La Guajira,ninguna,Sí,7,medio,832249,medio,regular,20251026
+COM0666,urbana,Chocó,solar,Sí,6,medio,1505788,alto,regular,20251027
+COM0667,urbana,Antioquia,eólica,Sí,20,universitario,1205721,medio,malo,20251028
+COM0668,urbana,Chocó,ninguna,Sí,22,universitario,489773,alto,regular,20251029
+COM0669,urbana,Chocó,ninguna,No,13,universitario,1688287,bajo,bueno,20251030
+COM0670,urbana,Antioquia,solar,Sí,18,universitario,642808,medio,regular,20251031
+COM0671,urbana,Nariño,eólica,No,4,técnico,1429775,bajo,bueno,20251101
+COM0672,rural,Chocó,gas,No,22,básico,399764,bajo,malo,20251102
+COM0673,urbana,Chocó,leña,No,17,universitario,1470933,bajo,malo,20251103
+COM0674,urbana,Nariño,solar,Sí,19,técnico,1691449,bajo,regular,20251104
+COM0675,urbana,Chocó,ninguna,Sí,11,básico,721777,medio,bueno,20251105
+COM0676,rural,Chocó,leña,No,22,universitario,612712,bajo,regular,20251106
+COM0677,urbana,Chocó,leña,Sí,16,básico,1195781,alto,malo,20251107
+COM0678,urbana,Cundinamarca,leña,Sí,12,universitario,1159734,medio,regular,20251108
+COM0679,rural,Nariño,gas,No,1,técnico,1312884,bajo,regular,20251109
+COM0680,rural,Chocó,eléctrica,No,12,medio,1967832,medio,bueno,20251110
+COM0681,rural,Nariño,solar,No,6,medio,460576,alto,malo,20251111
+COM0682,urbana,La Guajira,eléctrica,Sí,9,básico,1913161,bajo,regular,20251112
+COM0683,urbana,La Guajira,eléctrica,No,22,técnico,910682,alto,bueno,20251113
+COM0684,rural,Chocó,eléctrica,Sí,5,medio,1213605,bajo,regular,20251114
+COM0685,rural,Nariño,leña,Sí,2,universitario,1212374,alto,bueno,20251115
+COM0686,urbana,Nariño,eólica,No,2,medio,1810399,bajo,bueno,20251116
+COM0687,urbana,Nariño,leña,Sí,17,básico,316939,medio,regular,20251117
+COM0688,urbana,Cundinamarca,leña,Sí,10,básico,743931,bajo,malo,20251118
+COM0689,rural,La Guajira,ninguna,Sí,21,técnico,606604,medio,malo,20251119
+COM0690,urbana,Nariño,ninguna,No,19,básico,499294,bajo,bueno,20251120
+COM0691,urbana,Nariño,eléctrica,No,4,medio,1230170,bajo,malo,20251121
+COM0692,urbana,Cundinamarca,leña,No,18,medio,362119,alto,bueno,20251122
+COM0693,urbana,Cundinamarca,eléctrica,No,21,medio,990681,alto,malo,20251123
+COM0694,urbana,Nariño,ninguna,Sí,18,medio,1492834,alto,regular,20251124
+COM0695,urbana,Antioquia,eólica,Sí,14,técnico,1758251,bajo,malo,20251125
+COM0696,rural,Nariño,solar,Sí,15,universitario,1303750,bajo,bueno,20251126
+COM0697,urbana,Nariño,eléctrica,Sí,23,universitario,1567403,bajo,bueno,20251127
+COM0698,urbana,Cundinamarca,eólica,Sí,8,técnico,1615777,medio,malo,20251128
+COM0699,urbana,Cundinamarca,solar,No,3,básico,1278167,medio,regular,20251129
+COM0700,urbana,Nariño,gas,Sí,14,universitario,449805,bajo,bueno,20251130
+COM0701,urbana,Nariño,eléctrica,Sí,11,básico,450685,alto,bueno,20251201
+COM0702,urbana,Nariño,eléctrica,Sí,22,universitario,1981476,alto,bueno,20251202
+COM0703,urbana,Cundinamarca,gas,Sí,2,básico,677224,alto,bueno,20251203
+COM0704,urbana,Nariño,gas,No,22,técnico,779498,bajo,bueno,20251204
+COM0705,urbana,Nariño,eléctrica,Sí,13,medio,1484836,alto,regular,20251205
+COM0706,rural,Chocó,gas,Sí,16,básico,538178,bajo,malo,20251206
+COM0707,urbana,Antioquia,leña,No,18,medio,559418,medio,regular,20251207
+COM0708,rural,La Guajira,solar,Sí,5,básico,329680,alto,regular,20251208
+COM0709,urbana,Antioquia,solar,Sí,3,básico,534433,medio,bueno,20251209
+COM0710,rural,Chocó,solar,Sí,6,básico,664446,alto,regular,20251210
+COM0711,rural,La Guajira,leña,No,18,básico,767616,bajo,bueno,20251211
+COM0712,urbana,Nariño,gas,No,16,básico,748934,bajo,regular,20251212
+COM0713,urbana,Chocó,eólica,No,15,medio,860733,bajo,bueno,20251213
+COM0714,urbana,Nariño,gas,Sí,14,básico,1347725,bajo,bueno,20251214
+COM0715,urbana,Cundinamarca,eléctrica,No,21,medio,1878660,alto,regular,20251215
+COM0716,rural,Chocó,ninguna,Sí,7,técnico,1749915,medio,regular,20251216
+COM0717,rural,Cundinamarca,solar,Sí,18,universitario,963582,bajo,malo,20251217
+COM0718,rural,Chocó,gas,Sí,7,básico,1110506,alto,malo,20251218
+COM0719,urbana,Chocó,eólica,Sí,17,universitario,1771617,medio,malo,20251219
+COM0720,rural,Cundinamarca,eléctrica,Sí,15,medio,1123271,bajo,regular,20251220
+COM0721,rural,La Guajira,leña,No,19,técnico,1213946,medio,regular,20251221
+COM0722,urbana,Antioquia,leña,No,18,técnico,892610,bajo,bueno,20251222
+COM0723,urbana,Nariño,eólica,Sí,9,técnico,1142753,medio,malo,20251223
+COM0724,rural,Chocó,eléctrica,Sí,16,universitario,1320004,medio,bueno,20251224
+COM0725,urbana,Nariño,solar,Sí,12,medio,1982964,bajo,bueno,20251225
+COM0726,rural,Cundinamarca,gas,Sí,12,básico,1871897,alto,bueno,20251226
+COM0727,urbana,Nariño,eléctrica,No,6,básico,719204,medio,bueno,20251227
+COM0728,rural,Cundinamarca,leña,Sí,9,medio,1121939,bajo,malo,20251228
+COM0729,urbana,Nariño,eólica,No,1,universitario,399244,medio,bueno,20251229
+COM0730,urbana,Antioquia,eólica,Sí,3,básico,1840436,medio,regular,20251230
+COM0731,urbana,Antioquia,gas,Sí,5,medio,687932,alto,regular,20251231
+COM0732,rural,Antioquia,eólica,Sí,23,básico,1705971,medio,regular,20260101
+COM0733,rural,Antioquia,eólica,Sí,17,técnico,1478940,medio,malo,20260102
+COM0734,urbana,Antioquia,eléctrica,Sí,22,básico,1758835,bajo,bueno,20260103
+COM0735,urbana,Antioquia,solar,No,5,universitario,1817553,bajo,malo,20260104
+COM0736,rural,Cundinamarca,gas,Sí,22,medio,702968,alto,bueno,20260105
+COM0737,urbana,Chocó,eléctrica,No,16,universitario,1548641,medio,malo,20260106
+COM0738,rural,Nariño,solar,Sí,13,medio,352127,medio,malo,20260107
+COM0739,urbana,Antioquia,eléctrica,Sí,23,técnico,1292281,medio,bueno,20260108
+COM0740,urbana,Cundinamarca,ninguna,Sí,10,medio,1161864,alto,malo,20260109
+COM0741,urbana,Cundinamarca,eléctrica,No,18,básico,1960226,medio,bueno,20260110
+COM0742,urbana,Cundinamarca,eólica,Sí,1,básico,1621696,bajo,regular,20260111
+COM0743,rural,Chocó,solar,No,2,técnico,1987040,alto,regular,20260112
+COM0744,urbana,Nariño,gas,Sí,10,medio,399122,bajo,regular,20260113
+COM0745,urbana,Chocó,gas,No,5,técnico,632548,bajo,malo,20260114
+COM0746,rural,La Guajira,solar,Sí,13,básico,1692652,alto,regular,20260115
+COM0747,urbana,Cundinamarca,eólica,No,18,universitario,921458,bajo,bueno,20260116
+COM0748,urbana,La Guajira,leña,No,15,técnico,1688427,medio,regular,20260117
+COM0749,rural,Antioquia,eléctrica,No,20,universitario,1831439,alto,regular,20260118
+COM0750,rural,Antioquia,eólica,Sí,21,universitario,1566488,bajo,malo,20260119
+COM0751,urbana,Chocó,ninguna,Sí,23,medio,1584427,medio,bueno,20260120
+COM0752,rural,Nariño,solar,Sí,6,técnico,1704509,medio,malo,20260121
+COM0753,rural,La Guajira,eléctrica,No,7,universitario,920804,bajo,malo,20260122
+COM0754,urbana,Nariño,gas,Sí,18,universitario,1880821,medio,bueno,20260123
+COM0755,urbana,Chocó,leña,No,19,medio,807750,alto,malo,20260124
+COM0756,rural,Antioquia,ninguna,Sí,15,medio,1456300,bajo,bueno,20260125
+COM0757,rural,Nariño,gas,Sí,21,básico,698008,medio,regular,20260126
+COM0758,urbana,Nariño,solar,Sí,6,universitario,1623957,medio,bueno,20260127
+COM0759,rural,Antioquia,eléctrica,No,8,básico,1299291,bajo,bueno,20260128
+COM0760,rural,La Guajira,solar,No,12,universitario,1752499,bajo,bueno,20260129
+COM0761,urbana,Antioquia,eléctrica,No,0,básico,1876407,bajo,malo,20260130
+COM0762,urbana,Nariño,eólica,Sí,7,medio,999495,bajo,bueno,20260131
+COM0763,urbana,La Guajira,leña,No,23,técnico,547541,alto,bueno,20260201
+COM0764,rural,La Guajira,eólica,No,21,medio,1331328,bajo,bueno,20260202
+COM0765,urbana,Antioquia,eólica,Sí,3,básico,928935,alto,regular,20260203
+COM0766,urbana,Nariño,solar,No,2,básico,1907895,alto,bueno,20260204
+COM0767,rural,Chocó,leña,No,2,técnico,474001,bajo,malo,20260205
+COM0768,rural,Nariño,eléctrica,No,21,universitario,1676467,alto,bueno,20260206
+COM0769,urbana,Cundinamarca,eléctrica,No,12,básico,1799643,bajo,bueno,20260207
+COM0770,rural,Chocó,ninguna,Sí,7,básico,617455,bajo,regular,20260208
+COM0771,urbana,La Guajira,gas,Sí,6,básico,805329,medio,bueno,20260209
+COM0772,rural,Chocó,ninguna,No,0,técnico,365867,bajo,malo,20260210
+COM0773,urbana,La Guajira,ninguna,Sí,15,medio,388780,medio,bueno,20260211
+COM0774,urbana,La Guajira,eléctrica,No,5,básico,1405772,alto,malo,20260212
+COM0775,rural,Chocó,solar,No,6,técnico,897993,medio,regular,20260213
+COM0776,urbana,La Guajira,eólica,No,11,básico,1144326,alto,bueno,20260214
+COM0777,urbana,La Guajira,eólica,No,22,universitario,1174072,bajo,regular,20260215
+COM0778,rural,Cundinamarca,eólica,Sí,8,técnico,800653,alto,bueno,20260216
+COM0779,rural,Nariño,leña,Sí,10,básico,576735,alto,malo,20260217
+COM0780,rural,Nariño,eléctrica,Sí,9,técnico,1970111,bajo,regular,20260218
+COM0781,rural,Cundinamarca,solar,Sí,20,básico,300727,alto,bueno,20260219
+COM0782,urbana,Chocó,leña,Sí,0,medio,1392398,bajo,malo,20260220
+COM0783,urbana,Antioquia,gas,Sí,17,básico,1319051,medio,regular,20260221
+COM0784,urbana,Antioquia,solar,No,3,técnico,1714119,bajo,bueno,20260222
+COM0785,urbana,Antioquia,ninguna,No,4,universitario,1460689,bajo,regular,20260223
+COM0786,rural,Cundinamarca,solar,Sí,8,universitario,1568182,alto,bueno,20260224
+COM0787,urbana,Cundinamarca,solar,Sí,16,universitario,692575,medio,malo,20260225
+COM0788,urbana,La Guajira,eólica,No,2,básico,690732,bajo,malo,20260226
+COM0789,urbana,Antioquia,solar,Sí,15,medio,1932955,medio,regular,20260227
+COM0790,rural,Chocó,ninguna,Sí,4,básico,773594,medio,regular,20260228
+COM0791,urbana,Chocó,ninguna,Sí,15,universitario,454591,alto,bueno,20260301
+COM0792,urbana,Antioquia,eléctrica,No,2,técnico,1759185,bajo,malo,20260302
+COM0793,urbana,Antioquia,solar,Sí,19,universitario,1554179,alto,bueno,20260303
+COM0794,rural,Antioquia,eólica,No,14,técnico,479006,bajo,malo,20260304
+COM0795,urbana,Cundinamarca,solar,Sí,2,medio,1323300,medio,regular,20260305
+COM0796,rural,Cundinamarca,gas,Sí,19,técnico,1721525,bajo,bueno,20260306
+COM0797,rural,Cundinamarca,gas,Sí,13,básico,1298607,bajo,bueno,20260307
+COM0798,urbana,Nariño,eólica,Sí,15,básico,1508488,medio,malo,20260308
+COM0799,rural,Chocó,eléctrica,No,16,básico,913655,medio,malo,20260309
+COM0800,rural,Chocó,eléctrica,No,23,técnico,313265,bajo,malo,20260310
+COM0801,rural,La Guajira,ninguna,No,19,básico,1747216,alto,regular,20260311
+COM0802,urbana,Cundinamarca,ninguna,No,22,básico,1762417,bajo,bueno,20260312
+COM0803,urbana,Nariño,leña,No,17,básico,1952486,medio,malo,20260313
+COM0804,rural,Nariño,eólica,No,17,medio,1646649,alto,regular,20260314
+COM0805,urbana,Chocó,solar,No,21,técnico,624036,medio,malo,20260315
+COM0806,rural,Cundinamarca,eólica,Sí,13,técnico,975899,medio,bueno,20260316
+COM0807,rural,La Guajira,leña,Sí,17,universitario,618774,alto,malo,20260317
+COM0808,rural,Cundinamarca,ninguna,Sí,14,técnico,1570287,medio,bueno,20260318
+COM0809,urbana,Antioquia,eólica,No,14,medio,786626,medio,regular,20260319
+COM0810,urbana,Cundinamarca,eólica,Sí,5,técnico,1226719,medio,regular,20260320
+COM0811,rural,Antioquia,ninguna,Sí,14,medio,1519033,medio,malo,20260321
+COM0812,rural,Antioquia,leña,No,17,medio,955313,medio,bueno,20260322
+COM0813,urbana,La Guajira,ninguna,No,3,técnico,911868,medio,bueno,20260323
+COM0814,rural,Chocó,eléctrica,No,22,universitario,639606,medio,bueno,20260324
+COM0815,rural,Cundinamarca,solar,Sí,7,básico,937684,medio,malo,20260325
+COM0816,urbana,Antioquia,ninguna,No,14,básico,1707757,medio,bueno,20260326
+COM0817,urbana,Cundinamarca,leña,Sí,2,técnico,1443886,bajo,bueno,20260327
+COM0818,urbana,Chocó,gas,Sí,14,técnico,1504656,bajo,bueno,20260328
+COM0819,urbana,Chocó,eléctrica,Sí,12,medio,1659648,medio,bueno,20260329
+COM0820,urbana,Nariño,gas,Sí,8,técnico,1038456,bajo,malo,20260330
+COM0821,rural,Chocó,ninguna,Sí,1,medio,1438452,alto,malo,20260331
+COM0822,urbana,La Guajira,eléctrica,No,23,universitario,849264,bajo,bueno,20260401
+COM0823,urbana,Antioquia,solar,Sí,7,técnico,1735704,medio,bueno,20260402
+COM0824,urbana,Nariño,ninguna,No,19,básico,982986,medio,regular,20260403
+COM0825,urbana,La Guajira,solar,Sí,16,básico,660400,bajo,regular,20260404
+COM0826,rural,Cundinamarca,eólica,Sí,12,técnico,1711257,medio,bueno,20260405
+COM0827,urbana,Antioquia,gas,Sí,0,medio,490861,alto,bueno,20260406
+COM0828,urbana,Chocó,eléctrica,Sí,1,básico,933619,alto,regular,20260407
+COM0829,rural,Antioquia,solar,No,14,medio,551666,medio,regular,20260408
+COM0830,urbana,Cundinamarca,leña,Sí,11,técnico,1618246,alto,bueno,20260409
+COM0831,urbana,Nariño,solar,Sí,13,técnico,928151,alto,malo,20260410
+COM0832,urbana,Nariño,leña,Sí,1,básico,1257004,bajo,malo,20260411
+COM0833,urbana,Nariño,ninguna,Sí,17,técnico,1547697,alto,bueno,20260412
+COM0834,urbana,Chocó,eléctrica,No,21,universitario,635510,bajo,bueno,20260413
+COM0835,urbana,La Guajira,solar,Sí,6,universitario,1297821,medio,regular,20260414
+COM0836,urbana,La Guajira,solar,No,22,básico,752333,bajo,regular,20260415
+COM0837,rural,Antioquia,eléctrica,No,5,universitario,1404672,medio,malo,20260416
+COM0838,urbana,Chocó,solar,No,13,medio,1157617,medio,bueno,20260417
+COM0839,urbana,Nariño,leña,No,7,básico,350248,medio,regular,20260418
+COM0840,rural,Nariño,solar,No,21,básico,1554304,medio,malo,20260419
+COM0841,urbana,Cundinamarca,gas,No,1,medio,1282716,medio,malo,20260420
+COM0842,rural,Cundinamarca,ninguna,No,16,universitario,379888,bajo,malo,20260421
+COM0843,urbana,Nariño,eólica,Sí,4,universitario,1554930,medio,regular,20260422
+COM0844,rural,Nariño,leña,Sí,13,universitario,540346,alto,regular,20260423
+COM0845,urbana,Chocó,gas,Sí,23,básico,918821,alto,bueno,20260424
+COM0846,urbana,La Guajira,ninguna,No,19,básico,341954,medio,bueno,20260425
+COM0847,urbana,Cundinamarca,eléctrica,No,20,universitario,651863,alto,malo,20260426
+COM0848,rural,La Guajira,leña,Sí,20,técnico,964164,bajo,malo,20260427
+COM0849,urbana,Chocó,eólica,No,21,universitario,562739,bajo,regular,20260428
+COM0850,urbana,Nariño,ninguna,Sí,2,medio,1640312,medio,regular,20260429
+COM0851,urbana,La Guajira,eólica,Sí,4,básico,1913507,medio,bueno,20260430
+COM0852,rural,Nariño,eléctrica,No,15,medio,1603369,medio,bueno,20260501
+COM0853,urbana,Nariño,eléctrica,Sí,17,medio,624809,alto,bueno,20260502
+COM0854,rural,Antioquia,leña,Sí,16,básico,1238327,alto,regular,20260503
+COM0855,urbana,La Guajira,solar,No,10,técnico,568116,bajo,malo,20260504
+COM0856,urbana,La Guajira,eléctrica,No,16,universitario,1626602,alto,bueno,20260505
+COM0857,urbana,Nariño,ninguna,Sí,15,medio,764271,bajo,bueno,20260506
+COM0858,urbana,Chocó,solar,No,22,básico,849308,alto,regular,20260507
+COM0859,urbana,Antioquia,gas,Sí,1,medio,1260252,bajo,bueno,20260508
+COM0860,urbana,Nariño,eólica,Sí,3,universitario,664765,medio,malo,20260509
+COM0861,rural,Cundinamarca,solar,Sí,20,técnico,344912,alto,regular,20260510
+COM0862,urbana,Cundinamarca,eólica,No,6,técnico,312879,bajo,bueno,20260511
+COM0863,urbana,Antioquia,solar,Sí,1,técnico,858086,alto,bueno,20260512
+COM0864,urbana,Chocó,gas,No,5,básico,1980655,medio,regular,20260513
+COM0865,urbana,Nariño,eléctrica,No,16,básico,1831618,bajo,regular,20260514
+COM0866,urbana,La Guajira,gas,No,6,técnico,1001433,alto,bueno,20260515
+COM0867,urbana,Antioquia,eléctrica,Sí,4,universitario,1686511,alto,malo,20260516
+COM0868,urbana,Chocó,eléctrica,No,4,universitario,787947,medio,regular,20260517
+COM0869,rural,La Guajira,eólica,Sí,19,básico,958210,medio,malo,20260518
+COM0870,rural,Cundinamarca,ninguna,Sí,15,técnico,459472,bajo,bueno,20260519
+COM0871,urbana,Cundinamarca,gas,Sí,18,universitario,1098385,alto,malo,20260520
+COM0872,urbana,La Guajira,solar,Sí,8,universitario,930698,alto,bueno,20260521
+COM0873,rural,Antioquia,gas,No,4,universitario,1998019,medio,bueno,20260522
+COM0874,urbana,Cundinamarca,eólica,Sí,7,básico,1503183,medio,bueno,20260523
+COM0875,urbana,Nariño,eléctrica,Sí,8,técnico,1816831,bajo,bueno,20260524
+COM0876,urbana,La Guajira,eólica,No,4,medio,1601288,alto,malo,20260525
+COM0877,rural,La Guajira,leña,Sí,9,técnico,1352631,alto,bueno,20260526
+COM0878,rural,Cundinamarca,leña,No,1,técnico,600314,bajo,bueno,20260527
+COM0879,urbana,Antioquia,solar,Sí,8,básico,1342835,bajo,malo,20260528
+COM0880,urbana,Nariño,eólica,No,10,universitario,529016,medio,regular,20260529
+COM0881,urbana,Antioquia,solar,No,3,universitario,1638971,medio,malo,20260530
+COM0882,rural,Chocó,solar,Sí,21,básico,960284,bajo,malo,20260531
+COM0883,urbana,Chocó,leña,Sí,21,básico,1396613,bajo,malo,20260601
+COM0884,urbana,Cundinamarca,solar,Sí,21,básico,392115,alto,bueno,20260602
+COM0885,rural,Cundinamarca,leña,No,1,básico,1820608,bajo,bueno,20260603
+COM0886,urbana,Cundinamarca,eléctrica,Sí,22,básico,782870,bajo,bueno,20260604
+COM0887,rural,Chocó,eólica,Sí,5,medio,1418976,alto,regular,20260605
+COM0888,urbana,Antioquia,solar,Sí,13,técnico,1972389,bajo,bueno,20260606
+COM0889,urbana,Antioquia,leña,Sí,0,técnico,663308,medio,regular,20260607
+COM0890,urbana,Cundinamarca,gas,Sí,17,técnico,1572033,medio,bueno,20260608
+COM0891,rural,Nariño,solar,No,6,universitario,441774,alto,malo,20260609
+COM0892,rural,Antioquia,ninguna,Sí,0,medio,1193164,bajo,bueno,20260610
+COM0893,rural,Chocó,eléctrica,Sí,0,técnico,315385,medio,regular,20260611
+COM0894,urbana,La Guajira,eléctrica,No,0,universitario,1248729,medio,regular,20260612
+COM0895,rural,La Guajira,gas,No,23,medio,1908885,medio,bueno,20260613
+COM0896,urbana,La Guajira,leña,Sí,3,medio,808670,medio,malo,20260614
+COM0897,urbana,Nariño,solar,Sí,3,universitario,417369,bajo,bueno,20260615
+COM0898,rural,Cundinamarca,leña,Sí,17,medio,1044990,bajo,bueno,20260616
+COM0899,urbana,Chocó,eléctrica,No,10,universitario,1921975,bajo,bueno,20260617
+COM0900,urbana,Nariño,leña,Sí,0,técnico,389402,bajo,malo,20260618
+COM0901,urbana,Chocó,eléctrica,No,9,universitario,944062,medio,regular,20260619
+COM0902,urbana,Chocó,leña,No,8,medio,553724,alto,malo,20260620
+COM0903,urbana,Cundinamarca,gas,Sí,22,técnico,1039945,alto,regular,20260621
+COM0904,urbana,La Guajira,eólica,Sí,3,técnico,1576176,medio,regular,20260622
+COM0905,urbana,Cundinamarca,gas,Sí,5,básico,1004397,medio,regular,20260623
+COM0906,rural,Nariño,gas,Sí,15,básico,1821895,alto,malo,20260624
+COM0907,rural,Nariño,eólica,Sí,1,medio,1998559,alto,bueno,20260625
+COM0908,urbana,Nariño,eólica,No,22,universitario,434585,medio,bueno,20260626
+COM0909,urbana,Cundinamarca,solar,No,17,universitario,1070543,medio,bueno,20260627
+COM0910,urbana,Chocó,solar,No,9,medio,968695,bajo,bueno,20260628
+COM0911,urbana,Chocó,gas,No,23,técnico,1452702,bajo,bueno,20260629
+COM0912,urbana,Antioquia,gas,Sí,23,medio,1950522,alto,malo,20260630
+COM0913,rural,Nariño,eléctrica,Sí,16,medio,1514488,medio,malo,20260701
+COM0914,urbana,Chocó,eléctrica,Sí,12,técnico,1347738,alto,malo,20260702
+COM0915,urbana,Antioquia,solar,No,23,universitario,1979697,bajo,malo,20260703
+COM0916,urbana,Chocó,ninguna,No,17,medio,1467213,bajo,malo,20260704
+COM0917,urbana,Nariño,ninguna,No,21,universitario,1207153,alto,malo,20260705
+COM0918,rural,La Guajira,solar,Sí,12,medio,917508,bajo,malo,20260706
+COM0919,rural,Nariño,eléctrica,Sí,16,técnico,1374969,medio,bueno,20260707
+COM0920,urbana,Cundinamarca,eléctrica,No,4,técnico,1930344,alto,regular,20260708
+COM0921,rural,Chocó,ninguna,Sí,10,básico,1203675,medio,malo,20260709
+COM0922,urbana,Chocó,leña,No,6,técnico,1828127,medio,regular,20260710
+COM0923,rural,Cundinamarca,leña,No,9,básico,821397,bajo,malo,20260711
+COM0924,rural,Cundinamarca,eléctrica,No,16,medio,1092425,medio,malo,20260712
+COM0925,urbana,La Guajira,leña,Sí,14,universitario,1313845,alto,bueno,20260713
+COM0926,urbana,Chocó,eólica,Sí,17,técnico,1442226,medio,regular,20260714
+COM0927,urbana,Chocó,solar,Sí,22,técnico,1866772,medio,bueno,20260715
+COM0928,urbana,La Guajira,solar,Sí,21,técnico,1204027,medio,bueno,20260716
+COM0929,rural,Antioquia,eléctrica,Sí,18,medio,352066,medio,regular,20260717
+COM0930,urbana,La Guajira,gas,No,1,básico,673994,medio,bueno,20260718
+COM0931,urbana,Nariño,ninguna,No,3,medio,1364714,bajo,malo,20260719
+COM0932,rural,Chocó,eléctrica,Sí,2,universitario,418558,alto,malo,20260720
+COM0933,rural,Cundinamarca,leña,Sí,6,medio,558480,bajo,malo,20260721
+COM0934,urbana,Nariño,ninguna,Sí,23,universitario,737743,alto,malo,20260722
+COM0935,urbana,Chocó,gas,Sí,17,técnico,1619910,alto,malo,20260723
+COM0936,urbana,La Guajira,leña,No,9,universitario,1426998,alto,bueno,20260724
+COM0937,urbana,Nariño,eólica,Sí,6,universitario,1955179,alto,bueno,20260725
+COM0938,rural,Chocó,leña,Sí,7,básico,1311214,alto,malo,20260726
+COM0939,urbana,Antioquia,eólica,Sí,5,universitario,329086,medio,malo,20260727
+COM0940,urbana,Antioquia,ninguna,No,21,universitario,425604,bajo,bueno,20260728
+COM0941,urbana,Cundinamarca,eólica,No,0,medio,1467900,bajo,regular,20260729
+COM0942,urbana,Chocó,ninguna,Sí,3,técnico,776785,medio,bueno,20260730
+COM0943,rural,Antioquia,ninguna,Sí,13,medio,1040970,alto,bueno,20260731
+COM0944,rural,La Guajira,ninguna,No,16,medio,1739641,bajo,bueno,20260801
+COM0945,urbana,Chocó,ninguna,No,19,técnico,303435,medio,bueno,20260802
+COM0946,urbana,La Guajira,ninguna,Sí,17,técnico,1508590,medio,bueno,20260803
+COM0947,urbana,La Guajira,leña,No,10,universitario,1014995,bajo,regular,20260804
+COM0948,rural,Antioquia,ninguna,No,20,universitario,1770851,bajo,malo,20260805
+COM0949,rural,Chocó,leña,No,13,básico,1012917,alto,malo,20260806
+COM0950,urbana,Nariño,ninguna,No,8,medio,675601,alto,regular,20260807
+COM0951,rural,Antioquia,eólica,No,14,técnico,1138821,bajo,malo,20260808
+COM0952,rural,Antioquia,ninguna,Sí,11,universitario,1139446,alto,malo,20260809
+COM0953,urbana,Chocó,gas,No,9,técnico,1774618,medio,malo,20260810
+COM0954,rural,Chocó,ninguna,Sí,18,universitario,592441,alto,regular,20260811
+COM0955,urbana,La Guajira,ninguna,No,23,básico,868178,alto,regular,20260812
+COM0956,urbana,Chocó,eólica,Sí,18,básico,583466,medio,malo,20260813
+COM0957,urbana,La Guajira,solar,No,5,técnico,860027,alto,malo,20260814
+COM0958,urbana,Antioquia,eólica,No,19,básico,1751511,medio,malo,20260815
+COM0959,urbana,Cundinamarca,gas,Sí,23,técnico,903841,alto,bueno,20260816
+COM0960,rural,Nariño,solar,No,5,universitario,308314,bajo,bueno,20260817
+COM0961,urbana,Antioquia,eléctrica,Sí,7,medio,918119,alto,bueno,20260818
+COM0962,rural,Chocó,eléctrica,No,0,básico,1718378,bajo,regular,20260819
+COM0963,urbana,Nariño,gas,Sí,21,universitario,1122545,bajo,malo,20260820
+COM0964,urbana,Cundinamarca,eólica,Sí,16,medio,941462,bajo,regular,20260821
+COM0965,urbana,Cundinamarca,leña,No,16,medio,446429,bajo,regular,20260822
+COM0966,urbana,La Guajira,gas,Sí,23,medio,529937,bajo,regular,20260823
+COM0967,rural,Nariño,solar,No,14,universitario,844653,medio,malo,20260824
+COM0968,urbana,La Guajira,solar,Sí,6,universitario,601173,medio,bueno,20260825
+COM0969,urbana,Antioquia,ninguna,Sí,18,técnico,1612457,medio,malo,20260826
+COM0970,urbana,Nariño,eléctrica,Sí,21,medio,693186,bajo,malo,20260827
+COM0971,rural,Antioquia,solar,No,22,medio,1958338,alto,regular,20260828
+COM0972,rural,La Guajira,gas,Sí,2,medio,640362,medio,regular,20260829
+COM0973,rural,Nariño,solar,Sí,21,técnico,1079966,alto,regular,20260830
+COM0974,urbana,La Guajira,gas,Sí,10,medio,1507147,alto,bueno,20260831
+COM0975,urbana,Nariño,leña,Sí,19,universitario,1065387,bajo,bueno,20260901
+COM0976,urbana,La Guajira,ninguna,No,18,medio,541474,bajo,bueno,20260902
+COM0977,urbana,Cundinamarca,eléctrica,No,8,básico,428692,bajo,malo,20260903
+COM0978,urbana,La Guajira,solar,Sí,9,universitario,1062790,medio,regular,20260904
+COM0979,urbana,Cundinamarca,gas,No,1,técnico,1739131,bajo,malo,20260905
+COM0980,urbana,La Guajira,eólica,Sí,0,medio,1520682,medio,bueno,20260906
+COM0981,urbana,Nariño,eléctrica,No,15,básico,1348870,medio,regular,20260907
+COM0982,rural,Nariño,leña,No,17,técnico,1315576,medio,bueno,20260908
+COM0983,urbana,Nariño,gas,No,22,técnico,1111028,medio,regular,20260909
+COM0984,urbana,Chocó,ninguna,Sí,16,universitario,398185,bajo,regular,20260910
+COM0985,rural,Antioquia,ninguna,No,5,técnico,1097866,medio,malo,20260911
+COM0986,urbana,Nariño,leña,Sí,13,técnico,358382,bajo,malo,20260912
+COM0987,rural,Cundinamarca,leña,No,22,técnico,1648818,bajo,bueno,20260913
+COM0988,urbana,Nariño,ninguna,Sí,14,técnico,828943,medio,malo,20260914
+COM0989,urbana,Chocó,solar,No,13,medio,907317,bajo,malo,20260915
+COM0990,rural,Cundinamarca,solar,No,23,medio,1656948,alto,malo,20260916
+COM0991,rural,Chocó,gas,No,21,medio,303771,bajo,regular,20260917
+COM0992,rural,Cundinamarca,eólica,Sí,2,medio,1684819,bajo,malo,20260918
+COM0993,urbana,La Guajira,gas,No,23,básico,1993675,medio,bueno,20260919
+COM0994,urbana,Antioquia,eólica,Sí,22,medio,1274303,medio,regular,20260920
+COM0995,urbana,Antioquia,leña,No,18,técnico,1316972,bajo,regular,20260921
+COM0996,urbana,Chocó,eléctrica,Sí,11,medio,620580,medio,malo,20260922
+COM0997,rural,Antioquia,gas,Sí,1,medio,1456355,alto,regular,20260923
+COM0998,urbana,Chocó,gas,Sí,2,universitario,949179,alto,bueno,20260924
+COM0999,rural,Chocó,eólica,Sí,17,técnico,1079085,medio,bueno,20260925
+COM1000,urbana,Chocó,leña,Sí,0,medio,1833895,bajo,regular,20260926
+COM1001,urbana,Antioquia,leña,Sí,19,medio,1078760,alto,malo,20260927
+COM1002,urbana,Chocó,eólica,Sí,20,medio,856664,alto,malo,20260928
+COM1003,rural,Antioquia,leña,No,5,básico,1336658,bajo,regular,20260929
+COM1004,rural,Chocó,ninguna,No,4,medio,780674,medio,bueno,20260930
+COM1005,rural,Nariño,solar,Sí,0,universitario,1426500,alto,regular,20261001
+COM1006,rural,Chocó,ninguna,Sí,18,técnico,853620,bajo,malo,20261002
+COM1007,rural,Cundinamarca,eléctrica,Sí,0,técnico,693145,bajo,malo,20261003
+COM1008,rural,Chocó,gas,Sí,20,medio,1919601,alto,regular,20261004
+COM1009,urbana,La Guajira,eléctrica,No,20,medio,693056,medio,bueno,20261005
+COM1010,urbana,Chocó,gas,No,15,medio,389031,alto,regular,20261006
+COM1011,urbana,Cundinamarca,solar,Sí,11,técnico,1815762,bajo,bueno,20261007
+COM1012,rural,Cundinamarca,leña,Sí,21,técnico,483024,alto,bueno,20261008
+COM1013,rural,Antioquia,ninguna,Sí,7,básico,1631711,medio,regular,20261009
+COM1014,urbana,Nariño,eólica,No,15,universitario,1376048,bajo,regular,20261010
+COM1015,rural,Chocó,ninguna,No,0,básico,359946,medio,bueno,20261011
+COM1016,rural,Antioquia,solar,Sí,3,universitario,1847358,alto,bueno,20261012
+COM1017,urbana,Nariño,eléctrica,Sí,9,básico,1244353,alto,bueno,20261013
+COM1018,urbana,Chocó,eólica,No,10,técnico,1612261,medio,bueno,20261014
+COM1019,rural,La Guajira,leña,No,16,básico,953525,alto,malo,20261015
+COM1020,urbana,Chocó,solar,Sí,22,universitario,1351341,medio,regular,20261016
+COM1021,rural,Cundinamarca,eólica,Sí,6,medio,605218,alto,bueno,20261017
+COM1022,urbana,Cundinamarca,solar,Sí,11,universitario,664939,medio,regular,20261018
+COM1023,rural,La Guajira,solar,No,20,medio,1974251,medio,bueno,20261019
+COM1024,rural,Antioquia,leña,Sí,6,técnico,793377,bajo,regular,20261020
+COM1025,rural,Nariño,gas,Sí,11,universitario,1308022,bajo,regular,20261021
+COM1026,urbana,Chocó,eólica,No,14,básico,973616,medio,bueno,20261022
+COM1027,rural,Cundinamarca,leña,Sí,1,universitario,666047,alto,bueno,20261023
+COM1028,rural,Antioquia,solar,No,13,medio,818790,alto,regular,20261024
+COM1029,urbana,La Guajira,leña,Sí,12,técnico,1498301,alto,regular,20261025
+COM1030,rural,Cundinamarca,gas,Sí,3,básico,1976443,medio,regular,20261026
+COM1031,urbana,La Guajira,ninguna,No,13,universitario,1828461,medio,malo,20261027
+COM1032,urbana,Chocó,eólica,Sí,13,medio,339339,medio,bueno,20261028
+COM1033,urbana,Nariño,gas,No,15,básico,1767549,medio,malo,20261029
+COM1034,urbana,Cundinamarca,eléctrica,Sí,6,técnico,604543,bajo,malo,20261030
+COM1035,urbana,Cundinamarca,eólica,Sí,18,básico,1315109,medio,bueno,20261031
+COM1036,rural,Chocó,gas,No,1,técnico,1756498,alto,bueno,20261101
+COM1037,urbana,Antioquia,solar,Sí,9,básico,1900773,bajo,malo,20261102
+COM1038,rural,Nariño,eólica,No,17,universitario,818993,alto,bueno,20261103
+COM1039,urbana,Cundinamarca,eólica,Sí,16,medio,1294135,medio,regular,20261104
+COM1040,urbana,Nariño,leña,Sí,4,universitario,1012932,bajo,regular,20261105
+COM1041,urbana,Cundinamarca,solar,Sí,11,universitario,1827671,medio,malo,20261106
+COM1042,rural,Nariño,eléctrica,Sí,5,técnico,1281271,bajo,malo,20261107
+COM1043,urbana,La Guajira,ninguna,No,21,técnico,1506117,alto,bueno,20261108
+COM1044,rural,Cundinamarca,gas,No,8,técnico,432385,medio,bueno,20261109
+COM1045,rural,Nariño,leña,Sí,19,universitario,1749639,medio,malo,20261110
+COM1046,rural,Antioquia,gas,Sí,0,básico,1292206,bajo,malo,20261111
+COM1047,urbana,La Guajira,eléctrica,No,21,básico,441002,bajo,regular,20261112
+COM1048,urbana,La Guajira,eléctrica,No,14,universitario,303285,medio,regular,20261113
+COM1049,rural,Antioquia,eólica,Sí,20,universitario,685781,bajo,bueno,20261114
+COM1050,urbana,Nariño,eléctrica,Sí,5,medio,860151,medio,regular,20261115
+COM1051,rural,Chocó,gas,Sí,18,técnico,1496352,bajo,bueno,20261116
+COM1052,urbana,Antioquia,solar,No,17,técnico,1236209,alto,bueno,20261117
+COM1053,rural,Nariño,solar,Sí,5,universitario,1894187,bajo,bueno,20261118
+COM1054,rural,Antioquia,eólica,Sí,12,universitario,1681688,alto,regular,20261119
+COM1055,rural,Antioquia,ninguna,No,0,básico,1402491,bajo,malo,20261120
+COM1056,urbana,Cundinamarca,gas,Sí,22,universitario,671687,bajo,malo,20261121
+COM1057,rural,Nariño,gas,Sí,22,básico,965979,medio,regular,20261122
+COM1058,urbana,Chocó,eléctrica,Sí,12,universitario,1552038,bajo,malo,20261123
+COM1059,urbana,Cundinamarca,gas,Sí,6,medio,1084278,bajo,bueno,20261124
+COM1060,rural,Antioquia,leña,Sí,14,medio,807553,alto,malo,20261125
+COM1061,rural,Antioquia,ninguna,Sí,11,básico,1276778,bajo,regular,20261126
+COM1062,rural,Antioquia,eléctrica,Sí,0,técnico,1814965,medio,malo,20261127
+COM1063,rural,Nariño,leña,No,14,medio,673410,alto,bueno,20261128
+COM1064,urbana,Nariño,eólica,No,3,básico,1113171,medio,bueno,20261129
+COM1065,urbana,Cundinamarca,solar,No,12,universitario,740924,medio,regular,20261130
+COM1066,rural,Chocó,eólica,Sí,22,universitario,1401595,medio,regular,20261201
+COM1067,urbana,Cundinamarca,solar,Sí,4,básico,1555802,medio,regular,20261202
+COM1068,urbana,La Guajira,eólica,Sí,1,técnico,1581745,alto,bueno,20261203
+COM1069,urbana,Antioquia,gas,Sí,22,básico,831661,bajo,malo,20261204
+COM1070,urbana,Antioquia,leña,Sí,0,básico,1893051,medio,malo,20261205
+COM1071,urbana,Antioquia,solar,No,15,medio,922215,alto,regular,20261206
+COM1072,urbana,Cundinamarca,eléctrica,Sí,22,básico,646229,medio,malo,20261207
+COM1073,urbana,Cundinamarca,leña,Sí,5,básico,1466572,bajo,malo,20261208
+COM1074,urbana,Antioquia,eléctrica,Sí,22,universitario,863508,alto,regular,20261209
+COM1075,rural,Cundinamarca,leña,No,15,medio,692647,alto,regular,20261210
+COM1076,urbana,Nariño,leña,Sí,13,universitario,1864547,bajo,bueno,20261211
+COM1077,urbana,Nariño,eólica,No,2,universitario,831930,alto,bueno,20261212
+COM1078,rural,Cundinamarca,solar,Sí,14,técnico,379971,bajo,bueno,20261213
+COM1079,urbana,Antioquia,solar,No,2,técnico,1928420,alto,bueno,20261214
+COM1080,rural,Cundinamarca,leña,No,22,medio,1775552,alto,malo,20261215
+COM1081,rural,Cundinamarca,gas,Sí,1,medio,1866049,bajo,malo,20261216
+COM1082,urbana,Cundinamarca,gas,Sí,0,técnico,697597,bajo,bueno,20261217
+COM1083,urbana,La Guajira,eléctrica,Sí,8,técnico,1051943,alto,bueno,20261218
+COM1084,rural,Nariño,eléctrica,Sí,8,técnico,1761350,alto,regular,20261219
+COM1085,rural,Chocó,eólica,No,22,técnico,1641502,bajo,malo,20261220
+COM1086,urbana,Chocó,leña,No,6,técnico,1615502,bajo,malo,20261221
+COM1087,rural,La Guajira,eléctrica,No,2,universitario,1046777,alto,bueno,20261222
+COM1088,urbana,Cundinamarca,eléctrica,No,17,medio,485784,alto,malo,20261223
+COM1089,rural,La Guajira,ninguna,Sí,10,universitario,1585412,alto,regular,20261224
+COM1090,urbana,La Guajira,leña,Sí,6,universitario,788161,bajo,regular,20261225
+COM1091,rural,Antioquia,eólica,No,8,básico,1499110,alto,malo,20261226
+COM1092,rural,Nariño,eléctrica,Sí,0,universitario,1146462,medio,bueno,20261227
+COM1093,rural,Chocó,eólica,No,13,técnico,1023879,bajo,malo,20261228
+COM1094,urbana,Cundinamarca,solar,Sí,19,técnico,1534854,alto,regular,20261229
+COM1095,urbana,Chocó,eólica,Sí,5,básico,397469,bajo,bueno,20261230
+COM1096,urbana,Chocó,gas,No,6,básico,1919814,medio,malo,20261231
+COM1097,urbana,Nariño,gas,Sí,9,básico,1744315,bajo,bueno,20270101
+COM1098,urbana,Chocó,eólica,No,6,básico,1802718,alto,bueno,20270102
+COM1099,rural,Chocó,gas,No,1,básico,1489325,medio,regular,20270103
+COM1100,urbana,La Guajira,solar,No,3,universitario,1031188,medio,bueno,20270104
+COM1101,urbana,Nariño,leña,No,20,básico,1494737,alto,malo,20270105
+COM1102,rural,Antioquia,gas,No,16,universitario,1746373,alto,bueno,20270106
+COM1103,rural,Cundinamarca,gas,No,0,medio,705123,alto,bueno,20270107
+COM1104,rural,Chocó,eólica,Sí,9,básico,698825,bajo,malo,20270108
+COM1105,rural,Cundinamarca,solar,Sí,18,básico,737359,bajo,regular,20270109
+COM1106,urbana,Antioquia,leña,No,14,universitario,1371512,bajo,regular,20270110
+COM1107,urbana,Cundinamarca,eólica,Sí,9,medio,801477,alto,malo,20270111
+COM1108,rural,Antioquia,eólica,Sí,18,universitario,1197691,alto,malo,20270112
+COM1109,rural,La Guajira,ninguna,Sí,11,universitario,530596,bajo,regular,20270113
+COM1110,urbana,Chocó,solar,No,23,básico,1967906,medio,bueno,20270114
+COM1111,rural,Antioquia,leña,No,15,técnico,1099595,bajo,malo,20270115
+COM1112,urbana,Cundinamarca,solar,Sí,8,técnico,1082046,medio,bueno,20270116
+COM1113,urbana,Chocó,leña,No,14,universitario,1525705,alto,malo,20270117
+COM1114,urbana,La Guajira,solar,No,16,básico,1895283,alto,regular,20270118
+COM1115,urbana,Chocó,eólica,No,13,medio,1030351,bajo,bueno,20270119
+COM1116,urbana,Antioquia,eólica,No,17,técnico,945499,bajo,bueno,20270120
+COM1117,urbana,La Guajira,eléctrica,No,1,medio,1733482,alto,malo,20270121
+COM1118,rural,Cundinamarca,gas,Sí,3,técnico,505671,bajo,bueno,20270122
+COM1119,urbana,La Guajira,ninguna,No,17,básico,825122,alto,malo,20270123
+COM1120,urbana,La Guajira,solar,Sí,6,universitario,594358,alto,regular,20270124
+COM1121,rural,Nariño,ninguna,No,12,medio,1603446,medio,bueno,20270125
+COM1122,rural,La Guajira,eléctrica,No,14,medio,1841820,bajo,malo,20270126
+COM1123,rural,La Guajira,gas,Sí,22,universitario,1076646,alto,bueno,20270127
+COM1124,rural,Chocó,solar,Sí,21,medio,826701,bajo,malo,20270128
+COM1125,rural,Cundinamarca,leña,No,0,técnico,1882369,medio,malo,20270129
+COM1126,urbana,Chocó,gas,Sí,10,universitario,1076041,medio,malo,20270130
+COM1127,urbana,Chocó,eólica,No,9,técnico,1189234,bajo,regular,20270131
+COM1128,urbana,Antioquia,eléctrica,Sí,4,técnico,1481753,bajo,bueno,20270201
+COM1129,urbana,Chocó,gas,Sí,15,básico,1547752,alto,regular,20270202
+COM1130,urbana,Nariño,gas,No,10,técnico,690447,medio,malo,20270203
+COM1131,rural,Nariño,eólica,No,20,básico,800850,medio,malo,20270204
+COM1132,urbana,Antioquia,solar,No,5,medio,1463473,medio,regular,20270205
+COM1133,urbana,Cundinamarca,leña,Sí,8,medio,1406984,bajo,regular,20270206
+COM1134,urbana,Cundinamarca,eólica,No,12,básico,1517327,alto,bueno,20270207
+COM1135,rural,Chocó,leña,No,23,técnico,416908,bajo,malo,20270208
+COM1136,urbana,Chocó,solar,No,7,universitario,545993,bajo,regular,20270209
+COM1137,rural,Chocó,gas,No,13,universitario,1578744,bajo,malo,20270210
+COM1138,urbana,Cundinamarca,leña,No,23,básico,1952595,alto,malo,20270211
+COM1139,urbana,La Guajira,eléctrica,Sí,0,medio,805421,bajo,bueno,20270212
+COM1140,urbana,Nariño,eléctrica,Sí,16,medio,1151563,medio,bueno,20270213
+COM1141,rural,La Guajira,eólica,No,23,universitario,1150712,medio,bueno,20270214
+COM1142,urbana,La Guajira,solar,Sí,4,básico,1466374,medio,regular,20270215
+COM1143,rural,Cundinamarca,eólica,No,1,universitario,941142,alto,malo,20270216
+COM1144,urbana,La Guajira,eólica,Sí,23,técnico,537902,bajo,regular,20270217
+COM1145,urbana,Antioquia,ninguna,No,8,técnico,620847,alto,regular,20270218
+COM1146,rural,Chocó,eólica,No,3,básico,774650,bajo,bueno,20270219
+COM1147,rural,Antioquia,ninguna,Sí,16,básico,363079,medio,malo,20270220
+COM1148,rural,Nariño,eléctrica,Sí,16,técnico,1894441,bajo,malo,20270221
+COM1149,rural,Chocó,eléctrica,Sí,20,medio,610258,bajo,bueno,20270222
+COM1150,rural,La Guajira,eólica,No,17,básico,782450,bajo,malo,20270223
+COM1151,rural,Nariño,eléctrica,No,15,técnico,816379,alto,bueno,20270224
+COM1152,rural,Chocó,solar,Sí,7,técnico,1415770,bajo,regular,20270225
+COM1153,rural,La Guajira,ninguna,No,10,medio,1819598,bajo,regular,20270226
+COM1154,rural,Antioquia,ninguna,Sí,20,medio,412333,bajo,bueno,20270227
+COM1155,rural,Chocó,eólica,Sí,20,medio,862080,alto,regular,20270228
+COM1156,rural,La Guajira,eléctrica,No,17,medio,345807,alto,regular,20270301
+COM1157,urbana,Antioquia,leña,Sí,22,universitario,1866089,alto,bueno,20270302
+COM1158,rural,Nariño,ninguna,Sí,23,medio,1735986,bajo,regular,20270303
+COM1159,rural,Nariño,eólica,Sí,9,universitario,960501,medio,malo,20270304
+COM1160,urbana,Nariño,eólica,Sí,12,básico,1858274,medio,regular,20270305
+COM1161,rural,Nariño,solar,Sí,16,técnico,928580,medio,bueno,20270306
+COM1162,urbana,Cundinamarca,gas,Sí,17,universitario,947272,bajo,malo,20270307
+COM1163,urbana,Chocó,gas,No,9,básico,838065,medio,malo,20270308
+COM1164,rural,Chocó,ninguna,Sí,15,básico,1386922,medio,regular,20270309
+COM1165,urbana,Cundinamarca,solar,Sí,19,universitario,1141135,medio,malo,20270310
+COM1166,rural,La Guajira,solar,Sí,4,básico,1967841,bajo,bueno,20270311
+COM1167,rural,La Guajira,solar,Sí,12,básico,609963,medio,malo,20270312
+COM1168,urbana,Nariño,ninguna,No,17,universitario,1483493,medio,regular,20270313
+COM1169,urbana,Antioquia,gas,No,16,básico,1196618,bajo,regular,20270314
+COM1170,urbana,La Guajira,solar,Sí,8,medio,847578,alto,malo,20270315
+COM1171,rural,Antioquia,eléctrica,No,13,medio,1723271,medio,bueno,20270316
+COM1172,rural,Chocó,eólica,No,16,técnico,723915,alto,bueno,20270317
+COM1173,rural,Antioquia,eólica,No,3,básico,475324,medio,regular,20270318
+COM1174,urbana,Chocó,leña,Sí,17,técnico,943784,bajo,regular,20270319
+COM1175,rural,Cundinamarca,leña,Sí,19,medio,1851726,alto,bueno,20270320
+COM1176,urbana,Cundinamarca,ninguna,Sí,23,medio,1143521,alto,malo,20270321
+COM1177,rural,Nariño,ninguna,No,23,medio,805180,alto,malo,20270322
+COM1178,urbana,La Guajira,eólica,Sí,14,básico,709824,alto,malo,20270323
+COM1179,rural,Nariño,eléctrica,No,10,básico,690857,medio,malo,20270324
+COM1180,urbana,Chocó,gas,Sí,11,medio,497345,medio,bueno,20270325
+COM1181,rural,Nariño,gas,Sí,8,técnico,1103051,alto,regular,20270326
+COM1182,urbana,Antioquia,ninguna,No,12,técnico,1950870,medio,regular,20270327
+COM1183,rural,Chocó,eléctrica,Sí,14,universitario,1070759,alto,malo,20270328
+COM1184,rural,Cundinamarca,ninguna,Sí,14,medio,1567556,alto,bueno,20270329
+COM1185,urbana,La Guajira,gas,No,4,técnico,1823445,bajo,bueno,20270330
+COM1186,rural,Chocó,ninguna,No,22,medio,1625499,alto,malo,20270331
+COM1187,rural,Chocó,solar,No,18,técnico,1792832,medio,malo,20270401
+COM1188,urbana,Antioquia,ninguna,No,19,universitario,1798117,alto,malo,20270402
+COM1189,urbana,La Guajira,eólica,No,13,universitario,809163,bajo,regular,20270403
+COM1190,rural,Cundinamarca,ninguna,No,16,medio,1108062,medio,malo,20270404
+COM1191,urbana,Chocó,eólica,Sí,17,técnico,1192007,bajo,regular,20270405
+COM1192,urbana,Chocó,eléctrica,Sí,20,básico,939724,bajo,bueno,20270406
+COM1193,urbana,Antioquia,gas,Sí,2,universitario,967538,alto,bueno,20270407
+COM1194,rural,Nariño,leña,Sí,1,medio,713151,bajo,regular,20270408
+COM1195,urbana,Cundinamarca,leña,No,0,medio,1281226,bajo,regular,20270409
+COM1196,rural,La Guajira,gas,No,9,técnico,978387,medio,regular,20270410
+COM1197,rural,Chocó,leña,No,18,medio,751069,bajo,regular,20270411
+COM1198,rural,Chocó,ninguna,Sí,16,universitario,367359,alto,malo,20270412
+COM1199,rural,Cundinamarca,eléctrica,No,11,medio,503460,alto,bueno,20270413
+COM1200,urbana,Nariño,eléctrica,Sí,0,medio,1625831,alto,malo,20270414
